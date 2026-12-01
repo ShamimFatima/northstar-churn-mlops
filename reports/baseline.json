@@ -1,0 +1,23 @@
+[
+  {
+    "model": "dummy_most_frequent",
+    "accuracy": 0.743,
+    "roc_auc": 0.5,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  {
+    "model": "logreg",
+    "accuracy": 0.771,
+    "roc_auc": 0.798,
+    "recall": 0.357,
+    "f1": 0.445
+  },
+  {
+    "model": "logreg_WITH_LEAK",
+    "accuracy": 0.965,
+    "roc_auc": 0.978,
+    "recall": 0.927,
+    "f1": 0.932
+  }
+]

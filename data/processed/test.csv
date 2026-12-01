@@ -1,0 +1,1601 @@
+customer_id,tenure_months,contract,internet_service,monthly_charges,total_charges,payment_method,support_calls,senior_citizen,num_products,last_login_days,retention_call_made,churn
+NS042-006443,20,Two year,Fiber optic,71.04,1471.31,Credit card,5,0,1,7,1,1
+NS042-005925,20,Month-to-month,DSL,47.1,870.87,Bank transfer,2,0,1,19,1,1
+NS042-004828,34,One year,Fiber optic,82.32,2590.46,Electronic check,2,1,5,21,0,0
+NS042-003825,19,Month-to-month,Fiber optic,71.63,1242.42,Credit card,1,0,1,4,1,1
+NS042-003444,9,Two year,Fiber optic,94.51,799.56,Mailed check,1,0,1,1,0,0
+NS042-007503,6,Month-to-month,Fiber optic,77.44,487.13,Electronic check,0,0,2,5,1,1
+NS042-001181,34,Month-to-month,Fiber optic,82.67,2806.97,Credit card,2,1,1,4,0,0
+NS042-001742,5,Month-to-month,Fiber optic,58.69,280.63,Electronic check,3,1,4,21,1,1
+NS042-001363,13,Month-to-month,DSL,58.81,800.22,Bank transfer,1,0,2,3,0,0
+NS042-006534,19,Month-to-month,Fiber optic,80.63,1519.5,Mailed check,2,0,1,12,0,1
+NS042-002182,5,Two year,DSL,54.32,275.44,Electronic check,1,0,4,10,0,0
+NS042-004118,10,Month-to-month,Fiber optic,83.15,837.13,Mailed check,0,0,2,6,1,1
+NS042-006395,51,One year,Fiber optic,101.43,4956.84,Electronic check,3,0,3,2,0,0
+NS042-006401,32,Month-to-month,None,36.68,1131.23,Mailed check,1,0,3,19,0,0
+NS042-002791,72,Month-to-month,DSL,65.23,4305.73,Credit card,4,0,5,1,0,0
+NS042-002824,30,Two year,DSL,52.88,1564.47,Credit card,3,0,3,0,0,0
+NS042-004409,39,Month-to-month,Fiber optic,86.56,3208.42,Electronic check,0,0,2,3,0,0
+NS042-006298,22,Month-to-month,Fiber optic,96.69,2171.82,Bank transfer,0,0,2,9,0,0
+NS042-002938,38,Month-to-month,DSL,26.89,1064.06,Electronic check,1,0,1,3,1,1
+NS042-000735,30,One year,DSL,67.53,2119.02,Mailed check,0,0,4,17,0,0
+NS042-005713,13,One year,None,27.3,324.46,Bank transfer,0,0,4,28,0,0
+NS042-007091,20,One year,DSL,52.02,1012.46,Mailed check,2,0,5,5,0,0
+NS042-002837,7,Month-to-month,None,31.35,229.03,Electronic check,1,0,1,14,1,1
+NS042-003976,18,Month-to-month,None,33.34,603.18,,0,0,2,6,0,0
+NS042-002696,7,Two year,DSL,40.85,290.9,Bank transfer,3,0,1,10,0,0
+NS042-000419,8,Two year,Fiber optic,48.67,377.0,Electronic check,0,0,3,3,0,0
+NS042-004130,54,One year,DSL,72.45,3986.38,Bank transfer,0,0,2,7,0,0
+NS042-005935,15,One year,Fiber optic,88.42,1198.82,Bank transfer,2,1,5,5,1,1
+NS042-000231,50,Month-to-month,None,18.0,811.7,Bank transfer,1,0,2,3,0,0
+NS042-006422,21,One year,None,18.0,381.36,Mailed check,2,0,2,23,0,0
+NS042-004960,2,Month-to-month,DSL,57.43,112.36,Mailed check,0,1,4,11,1,1
+NS042-006271,72,Month-to-month,Fiber optic,60.95,4217.9,Mailed check,0,0,1,13,0,0
+NS042-001058,20,Month-to-month,Fiber optic,96.09,1773.83,Credit card,3,0,4,2,1,1
+NS042-002426,55,Month-to-month,Fiber optic,103.1,5491.92,Mailed check,0,0,1,14,0,0
+NS042-004673,29,Month-to-month,DSL,55.55,1665.53,Bank transfer,2,0,5,6,1,0
+NS042-003797,23,One year,None,25.41,575.0,Bank transfer,2,0,3,29,0,0
+NS042-007436,6,Month-to-month,DSL,53.71,328.16,Bank transfer,2,1,4,18,0,0
+NS042-001496,14,Two year,None,20.41,265.78,Mailed check,0,0,4,8,0,0
+NS042-004751,31,Month-to-month,Fiber optic,93.36,2780.39,Electronic check,1,0,3,9,0,0
+NS042-001437,35,Month-to-month,DSL,58.25,2017.06,Mailed check,1,0,3,16,1,1
+NS042-001347,26,Month-to-month,Fiber optic,68.02,1777.55,Bank transfer,2,0,5,7,0,0
+NS042-000279,16,Two year,Fiber optic,81.83,1191.07,Credit card,1,1,3,14,0,0
+NS042-006256,9,One year,Fiber optic,87.77,810.61,Bank transfer,2,0,2,23,0,0
+NS042-003236,13,Two year,None,45.52,548.89,Credit card,4,1,1,7,0,0
+NS042-006365,40,Month-to-month,DSL,62.84,2387.28,Electronic check,1,0,3,1,0,0
+NS042-007973,58,Month-to-month,Fiber optic,85.03,4865.27,Electronic check,0,0,5,5,1,1
+NS042-002431,14,One year,None,25.01,318.19,Electronic check,1,0,4,3,0,0
+NS042-000741,21,Month-to-month,Fiber optic,69.2,1412.71,Credit card,4,0,3,9,0,0
+NS042-007223,12,Month-to-month,DSL,84.32,946.66,Credit card,2,0,4,16,0,0
+NS042-003964,46,Month-to-month,DSL,53.63,2451.57,Credit card,2,0,4,9,0,0
+NS042-003447,9,One year,DSL,63.59,528.65,Credit card,1,0,3,16,0,0
+NS042-002671,25,Month-to-month,None,48.72,1159.96,Credit card,3,1,5,29,1,0
+NS042-003853,25,Month-to-month,None,26.05,673.27,Mailed check,0,0,4,0,0,0
+NS042-001094,19,One year,Fiber optic,78.38,1498.52,Credit card,2,1,3,4,0,0
+NS042-005920,11,Month-to-month,DSL,52.68,540.55,Mailed check,2,0,4,1,0,0
+NS042-006993,12,Month-to-month,None,50.19,547.74,Electronic check,0,1,2,8,0,0
+NS042-006894,5,Month-to-month,DSL,55.41,278.76,Electronic check,1,0,1,18,1,1
+NS042-003325,16,Two year,Fiber optic,98.37,1602.31,Mailed check,2,0,4,2,1,1
+NS042-007347,39,Month-to-month,DSL,34.1,1304.59,Credit card,0,0,4,1,0,0
+NS042-007155,4,One year,Fiber optic,81.28,336.0,Mailed check,4,0,3,0,0,0
+NS042-000984,7,Month-to-month,DSL,55.37,384.55,Bank transfer,0,1,1,1,0,0
+NS042-001612,22,One year,None,37.61,838.75,Bank transfer,0,0,2,6,0,0
+NS042-001032,15,Month-to-month,Fiber optic,85.74,1179.52,Mailed check,0,0,4,4,0,0
+NS042-006374,26,Month-to-month,DSL,42.77,1024.84,Electronic check,1,0,3,40,0,0
+NS042-006708,39,One year,Fiber optic,91.5,3712.91,Mailed check,2,0,3,49,0,0
+NS042-003816,17,Month-to-month,DSL,64.8,1104.9,Electronic check,3,0,4,9,1,1
+NS042-005086,18,One year,Fiber optic,90.83,1527.34,Credit card,1,0,5,1,0,0
+NS042-000838,72,Month-to-month,None,35.92,2668.91,Electronic check,1,0,3,2,0,0
+NS042-002607,4,Month-to-month,DSL,50.87,190.6,Mailed check,1,0,2,20,0,0
+NS042-007855,30,One year,None,57.38,,Electronic check,5,0,3,11,1,1
+NS042-004288,27,Two year,Fiber optic,80.58,2245.83,Mailed check,1,0,4,7,0,0
+NS042-004344,35,One year,None,28.31,918.13,Electronic check,2,0,4,1,0,0
+NS042-004925,27,Month-to-month,None,26.28,677.38,Mailed check,1,0,1,1,0,0
+NS042-003049,8,Month-to-month,None,18.0,132.81,Bank transfer,1,0,1,0,0,0
+NS042-000643,11,Month-to-month,None,18.0,181.73,Electronic check,4,0,2,1,0,0
+NS042-002645,26,Two year,Fiber optic,85.7,2066.89,Credit card,2,0,3,7,0,0
+NS042-003437,59,Month-to-month,DSL,46.07,2496.45,Credit card,2,0,5,28,0,0
+NS042-001591,20,Month-to-month,Fiber optic,68.74,1375.52,Mailed check,1,0,4,3,0,0
+NS042-004800,41,Month-to-month,DSL,38.09,1435.48,Bank transfer,1,1,2,29,1,1
+NS042-003691,8,One year,Fiber optic,85.4,640.44,Bank transfer,1,0,5,5,0,0
+NS042-003516,3,One year,DSL,71.19,202.95,Bank transfer,1,0,3,1,0,0
+NS042-003136,31,Two year,Fiber optic,79.17,2368.01,Electronic check,2,1,5,11,0,0
+NS042-001070,21,Two year,DSL,48.59,1010.41,Mailed check,4,0,3,6,0,0
+NS042-002204,11,Month-to-month,DSL,54.13,601.33,Credit card,2,1,4,5,1,1
+NS042-003600,27,Month-to-month,DSL,66.04,1752.29,Bank transfer,1,0,2,16,1,1
+NS042-000949,72,Month-to-month,DSL,47.77,3258.44,Bank transfer,3,1,3,10,0,0
+NS042-005104,31,Two year,None,18.0,506.48,Electronic check,4,0,2,3,0,0
+NS042-006660,60,Month-to-month,DSL,40.42,2298.05,Bank transfer,3,1,2,14,0,0
+NS042-005699,72,Month-to-month,DSL,55.87,3805.5,Mailed check,7,1,3,14,0,0
+NS042-006292,31,Two year,DSL,41.03,1153.15,Credit card,1,1,1,2,0,0
+NS042-005192,14,Month-to-month,None,23.21,325.98,Mailed check,2,0,4,4,0,0
+NS042-000781,22,Two year,DSL,56.02,1226.26,Electronic check,2,0,3,1,0,0
+NS042-007546,64,Month-to-month,DSL,51.28,3312.72,Bank transfer,2,0,2,1,0,0
+NS042-005512,12,Month-to-month,Fiber optic,92.91,1061.41,Bank transfer,2,0,5,20,1,1
+NS042-006605,19,Month-to-month,Fiber optic,80.17,1401.06,Electronic check,1,0,1,10,1,1
+NS042-007702,72,One year,Fiber optic,102.02,6665.35,Electronic check,0,0,1,2,0,0
+NS042-000584,31,Two year,Fiber optic,75.78,2354.02,,2,0,2,4,0,0
+NS042-004152,16,Month-to-month,DSL,62.34,965.67,Mailed check,2,0,4,18,1,1
+NS042-000749,69,Two year,DSL,39.95,,Electronic check,1,0,2,15,0,0
+NS042-002984,16,Month-to-month,None,35.53,512.06,Electronic check,1,1,5,5,0,0
+NS042-007700,20,Month-to-month,DSL,49.83,919.31,Bank transfer,2,1,4,20,0,0
+NS042-001894,29,Month-to-month,Fiber optic,82.31,2235.78,Bank transfer,3,1,5,2,1,1
+NS042-004617,47,Month-to-month,Fiber optic,73.82,3346.84,Electronic check,4,0,5,12,1,1
+NS042-006012,10,Month-to-month,None,35.65,332.85,Electronic check,2,1,3,6,0,0
+NS042-002557,16,Month-to-month,Fiber optic,83.36,1208.79,Bank transfer,1,0,2,1,1,1
+NS042-003479,14,One year,DSL,63.45,799.76,Mailed check,1,0,1,10,1,1
+NS042-002053,40,Two year,Fiber optic,94.08,3938.76,Mailed check,2,0,3,1,0,0
+NS042-005581,42,Month-to-month,None,26.44,1023.27,Credit card,2,1,4,1,0,0
+NS042-006862,24,Month-to-month,DSL,27.31,628.75,Credit card,2,0,1,0,1,1
+NS042-005209,43,Month-to-month,Fiber optic,78.51,3527.24,Credit card,1,0,1,3,0,0
+NS042-002256,33,Two year,Fiber optic,110.67,3834.18,Electronic check,1,0,2,9,0,0
+NS042-007883,43,One year,None,23.85,,Mailed check,1,0,2,0,0,0
+NS042-002698,42,Month-to-month,Fiber optic,79.73,3108.58,Mailed check,1,1,2,3,1,1
+NS042-003115,18,One year,DSL,68.99,1287.97,Mailed check,1,0,2,7,0,0
+NS042-001305,39,Two year,Fiber optic,97.56,3455.34,Electronic check,0,0,2,12,1,1
+NS042-001362,14,One year,None,38.45,541.0,Credit card,3,0,4,3,0,0
+NS042-006790,64,Month-to-month,Fiber optic,74.09,4432.91,Bank transfer,1,0,1,26,1,1
+NS042-007968,58,Month-to-month,Fiber optic,97.12,5121.81,Electronic check,1,0,3,11,0,0
+NS042-003580,2,One year,Fiber optic,84.63,169.18,Mailed check,1,1,4,3,0,0
+NS042-000732,23,Month-to-month,Fiber optic,86.19,2025.12,Credit card,0,1,1,13,0,0
+NS042-002807,6,One year,Fiber optic,80.95,442.02,Electronic check,1,0,5,0,1,1
+NS042-000682,65,Month-to-month,None,20.11,1299.31,Electronic check,1,0,5,18,0,0
+NS042-007582,26,Month-to-month,Fiber optic,97.45,2652.35,Credit card,0,0,4,6,0,0
+NS042-002515,72,Two year,None,29.08,1932.24,Electronic check,1,0,2,6,0,0
+NS042-003765,38,One year,Fiber optic,76.77,3025.62,,4,0,2,0,1,1
+NS042-000476,29,Month-to-month,DSL,72.57,2142.82,Electronic check,2,0,1,17,0,0
+NS042-002303,63,Month-to-month,Fiber optic,80.63,4646.45,Electronic check,1,0,1,7,0,0
+NS042-004167,36,Month-to-month,Fiber optic,81.45,2975.78,Mailed check,0,1,5,4,0,0
+NS042-000829,26,Month-to-month,None,23.19,563.67,Electronic check,1,1,3,1,0,0
+NS042-003334,33,Month-to-month,DSL,63.97,1947.13,Bank transfer,2,0,4,40,1,1
+NS042-004899,8,One year,Fiber optic,84.18,679.06,Mailed check,1,0,2,0,0,0
+NS042-005478,31,One year,DSL,53.49,1561.93,Electronic check,2,0,5,8,0,0
+NS042-001815,24,Month-to-month,Fiber optic,59.18,1393.8,Mailed check,4,0,5,10,0,0
+NS042-000635,4,Month-to-month,DSL,82.27,,Mailed check,6,0,5,3,0,0
+NS042-005636,34,Month-to-month,DSL,54.32,1850.73,Bank transfer,1,1,5,2,0,0
+NS042-000066,40,One year,DSL,45.17,1788.73,Bank transfer,2,0,1,2,0,0
+NS042-001236,17,Month-to-month,DSL,38.7,660.19,Credit card,2,0,1,2,0,0
+NS042-004573,5,Month-to-month,None,18.0,89.26,,0,0,5,21,0,0
+NS042-007687,27,One year,Fiber optic,84.64,2269.79,Electronic check,1,0,1,34,0,0
+NS042-007539,26,Month-to-month,None,31.66,763.81,Mailed check,1,0,4,13,0,0
+NS042-000991,32,One year,Fiber optic,103.49,3150.95,Electronic check,4,0,4,17,0,0
+NS042-001830,42,Month-to-month,Fiber optic,75.5,3099.19,Credit card,3,0,5,3,0,0
+NS042-004274,19,Month-to-month,None,18.0,358.42,,0,0,2,12,1,1
+NS042-003529,45,Month-to-month,Fiber optic,84.0,3449.69,Credit card,3,1,2,1,0,0
+NS042-001555,46,One year,DSL,47.76,2101.92,Bank transfer,3,1,3,4,0,0
+NS042-005370,39,Month-to-month,DSL,65.23,2294.46,Credit card,2,1,2,2,0,0
+NS042-004591,12,Month-to-month,None,38.7,459.06,Electronic check,0,0,5,18,1,1
+NS042-002240,24,Month-to-month,None,30.9,771.14,Electronic check,2,0,2,3,1,1
+NS042-002814,20,Month-to-month,Fiber optic,87.59,1675.56,Credit card,1,0,5,15,0,0
+NS042-000340,33,Month-to-month,Fiber optic,61.3,1940.97,Electronic check,1,0,1,25,0,0
+NS042-002711,56,Month-to-month,Fiber optic,92.9,4835.91,Credit card,0,0,2,4,0,0
+NS042-006554,33,Month-to-month,Fiber optic,90.02,2692.42,Mailed check,3,0,4,18,0,0
+NS042-004123,40,Month-to-month,DSL,75.45,3084.19,Credit card,2,1,3,10,0,0
+NS042-007465,9,Month-to-month,Fiber optic,92.09,761.94,Electronic check,0,1,4,3,0,1
+NS042-007268,35,Two year,Fiber optic,102.33,3697.33,Credit card,1,0,4,12,0,0
+NS042-006827,49,Two year,DSL,59.65,2848.74,Mailed check,2,0,1,2,0,0
+NS042-002161,12,Month-to-month,Fiber optic,90.82,1089.23,Electronic check,0,0,5,6,0,0
+NS042-005313,21,One year,Fiber optic,94.87,1988.84,Electronic check,0,0,3,3,0,0
+NS042-000796,48,Month-to-month,None,18.0,854.48,Bank transfer,3,0,2,6,0,0
+NS042-005422,33,One year,DSL,41.19,1421.32,Electronic check,4,0,3,18,0,0
+NS042-003428,15,Two year,Fiber optic,78.53,1126.86,Credit card,4,0,1,0,0,1
+NS042-005549,30,Month-to-month,None,23.69,709.85,Electronic check,2,0,4,7,0,0
+NS042-004217,23,Month-to-month,None,18.0,377.25,Bank transfer,0,0,3,4,0,0
+NS042-002129,16,Month-to-month,DSL,74.07,1226.46,Credit card,2,0,3,2,0,0
+NS042-007755,57,Two year,Fiber optic,85.57,5104.27,Electronic check,2,0,1,1,0,0
+NS042-000055,23,One year,DSL,45.02,944.91,Electronic check,4,1,3,13,0,0
+NS042-000872,16,Two year,Fiber optic,80.5,1183.92,Mailed check,2,0,2,0,0,0
+NS042-003128,5,One year,DSL,55.57,272.58,Electronic check,0,0,2,17,0,0
+NS042-002224,71,Two year,Fiber optic,89.83,6685.12,Bank transfer,0,1,5,9,0,0
+NS042-006823,72,Month-to-month,DSL,41.03,2762.81,Mailed check,0,0,4,4,0,0
+NS042-005719,43,Month-to-month,DSL,39.93,1686.41,Credit card,1,1,5,7,0,0
+NS042-002220,27,Month-to-month,DSL,38.71,1063.55,Mailed check,3,0,4,16,0,0
+NS042-002408,8,Month-to-month,Fiber optic,82.01,641.2,Electronic check,1,0,3,39,1,1
+NS042-001604,21,Month-to-month,None,22.13,479.38,Bank transfer,5,1,2,2,1,1
+NS042-003666,58,Month-to-month,Fiber optic,92.42,5067.34,Electronic check,0,0,4,5,0,0
+NS042-005806,52,One year,DSL,54.75,2785.73,Electronic check,2,0,3,6,0,0
+NS042-002126,17,Month-to-month,DSL,63.2,979.56,Credit card,4,0,4,6,1,1
+NS042-000127,14,Month-to-month,DSL,49.39,698.53,Bank transfer,3,0,4,3,0,0
+NS042-002517,23,Month-to-month,Fiber optic,104.96,2301.69,Electronic check,1,0,2,7,1,1
+NS042-004451,57,Two year,None,18.0,975.57,Bank transfer,0,0,1,7,0,0
+NS042-007456,72,One year,Fiber optic,98.66,7449.78,Electronic check,1,0,3,23,0,0
+NS042-004737,14,Month-to-month,DSL,51.54,702.92,Electronic check,4,0,3,8,0,0
+NS042-002601,19,One year,Fiber optic,89.7,1743.77,Mailed check,2,0,2,33,0,0
+NS042-006471,42,One year,None,37.81,1665.48,Mailed check,3,0,1,5,1,0
+NS042-000589,23,Month-to-month,DSL,41.61,873.57,Electronic check,4,1,4,35,1,1
+NS042-005892,22,Month-to-month,Fiber optic,119.46,2518.93,Bank transfer,2,1,3,3,0,0
+NS042-003096,34,Month-to-month,Fiber optic,105.76,3733.31,Electronic check,1,0,3,14,1,1
+NS042-006786,20,Month-to-month,Fiber optic,79.28,1431.19,Mailed check,1,1,3,5,0,0
+NS042-001733,50,Month-to-month,Fiber optic,110.53,5013.59,,1,0,1,7,1,1
+NS042-003126,4,Month-to-month,DSL,60.46,244.23,Electronic check,0,0,5,10,0,0
+NS042-007088,10,Month-to-month,DSL,64.01,644.73,Bank transfer,5,0,2,9,0,0
+NS042-006747,27,Month-to-month,DSL,46.56,1190.66,Electronic check,0,0,1,2,1,1
+NS042-004787,18,One year,None,18.09,314.63,Electronic check,1,0,1,4,1,1
+NS042-006715,3,Two year,Fiber optic,81.64,221.81,Electronic check,1,0,4,3,1,0
+NS042-000047,12,Month-to-month,Fiber optic,70.96,873.23,Electronic check,3,0,3,3,1,1
+NS042-005590,26,Month-to-month,DSL,51.97,1258.36,Bank transfer,1,0,3,30,0,0
+NS042-002683,5,One year,Fiber optic,71.8,355.32,Electronic check,3,0,5,18,1,1
+NS042-004279,29,One year,Fiber optic,73.29,2004.6,Bank transfer,5,0,1,6,0,0
+NS042-004924,50,Month-to-month,None,19.8,958.75,Bank transfer,6,0,5,1,0,0
+NS042-003874,6,Two year,DSL,52.9,289.38,Bank transfer,2,0,5,12,0,0
+NS042-000945,11,Month-to-month,DSL,61.06,680.09,Electronic check,1,0,2,6,0,0
+NS042-002708,13,Month-to-month,DSL,52.5,652.95,Mailed check,0,0,5,0,1,1
+NS042-004835,8,Two year,DSL,45.76,366.84,Credit card,0,0,3,10,0,0
+NS042-000116,2,One year,Fiber optic,75.48,143.0,Bank transfer,2,0,2,34,0,0
+NS042-004511,9,Month-to-month,DSL,79.56,693.5,Mailed check,2,0,1,6,0,0
+NS042-007193,17,Month-to-month,Fiber optic,104.13,1768.26,Credit card,0,0,2,20,1,1
+NS042-001387,57,Month-to-month,None,19.11,990.74,Credit card,4,0,2,11,0,0
+NS042-000668,32,Month-to-month,None,44.65,1294.05,Mailed check,0,0,2,11,1,1
+NS042-001778,16,Month-to-month,None,18.0,281.23,Mailed check,2,0,1,30,0,0
+NS042-006803,17,Month-to-month,DSL,70.62,1151.02,Credit card,1,0,3,18,0,0
+NS042-007697,8,Two year,DSL,53.97,431.39,Electronic check,1,0,2,5,0,0
+NS042-001543,29,Month-to-month,Fiber optic,94.98,2827.49,Electronic check,3,0,3,9,1,1
+NS042-000878,25,One year,Fiber optic,82.5,1968.5,Credit card,1,0,2,6,0,1
+NS042-003960,14,Month-to-month,Fiber optic,80.32,1172.83,Electronic check,3,0,2,14,1,1
+NS042-000638,15,One year,DSL,58.43,791.56,Electronic check,4,0,5,25,1,1
+NS042-000681,16,Month-to-month,Fiber optic,77.79,1172.91,Mailed check,3,0,2,5,1,1
+NS042-007338,2,Month-to-month,None,28.76,53.98,Electronic check,2,0,1,2,0,0
+NS042-000256,19,Two year,Fiber optic,88.09,1606.76,Electronic check,0,0,1,2,0,0
+NS042-007658,37,Month-to-month,Fiber optic,88.02,2970.47,Electronic check,0,0,3,24,0,0
+NS042-003593,26,Month-to-month,DSL,46.85,1124.89,Electronic check,2,0,4,4,0,0
+NS042-006900,12,Month-to-month,DSL,59.37,663.85,Mailed check,0,0,2,5,0,0
+NS042-003234,15,Month-to-month,DSL,46.17,653.86,Electronic check,0,0,5,1,1,0
+NS042-000507,38,Two year,Fiber optic,97.64,3697.7,Electronic check,1,0,2,1,1,1
+NS042-003449,15,Two year,Fiber optic,78.86,1090.96,Bank transfer,2,0,3,1,1,1
+NS042-003177,13,Month-to-month,DSL,79.35,937.56,Electronic check,3,0,3,17,1,1
+NS042-002257,6,One year,None,18.0,99.19,Bank transfer,2,0,1,5,0,0
+NS042-001462,25,Month-to-month,DSL,50.51,1163.27,Mailed check,2,1,5,2,0,0
+NS042-003232,72,Month-to-month,None,20.63,1456.74,Credit card,4,0,2,0,0,0
+NS042-000012,72,One year,Fiber optic,89.78,6102.98,Bank transfer,2,0,3,24,0,0
+NS042-007579,4,Month-to-month,Fiber optic,93.93,374.37,Bank transfer,0,0,5,1,0,0
+NS042-005517,24,Month-to-month,Fiber optic,82.9,2009.69,Mailed check,1,0,4,23,0,0
+NS042-002959,23,Two year,DSL,54.44,1287.79,Mailed check,0,0,4,17,0,0
+NS042-001056,2,Two year,Fiber optic,76.38,159.72,Bank transfer,2,0,4,3,0,0
+NS042-006383,35,One year,Fiber optic,89.67,2872.6,Mailed check,1,1,2,12,0,0
+NS042-007809,67,Month-to-month,None,18.5,1224.47,Mailed check,0,0,2,2,0,0
+NS042-005946,58,Month-to-month,None,30.52,1698.57,Mailed check,0,0,5,3,0,0
+NS042-004685,19,Month-to-month,DSL,61.82,1107.35,Electronic check,0,0,5,3,0,0
+NS042-004853,17,Month-to-month,Fiber optic,67.38,1114.54,Electronic check,0,0,2,6,1,1
+NS042-003771,9,Two year,None,32.92,284.07,Electronic check,0,0,2,1,0,0
+NS042-000463,35,Month-to-month,DSL,69.09,2433.78,Bank transfer,2,0,2,4,0,0
+NS042-002133,23,Two year,DSL,71.85,1707.37,Bank transfer,0,0,5,6,0,0
+NS042-005004,17,Month-to-month,None,22.38,380.06,Mailed check,2,0,1,9,0,0
+NS042-004885,14,Two year,DSL,47.1,620.27,Credit card,1,0,2,5,0,0
+NS042-001548,39,Month-to-month,DSL,53.26,2126.02,Bank transfer,6,0,4,8,0,0
+NS042-002632,16,Two year,DSL,58.29,931.45,Electronic check,1,1,3,1,0,0
+NS042-002052,27,Month-to-month,DSL,53.92,1380.6,Electronic check,1,0,4,5,1,1
+NS042-001277,44,Month-to-month,None,18.0,742.04,Electronic check,1,0,2,6,0,0
+NS042-005658,36,Month-to-month,Fiber optic,112.04,3842.38,Electronic check,0,0,5,8,1,1
+NS042-006606,5,Two year,Fiber optic,94.15,488.01,Bank transfer,1,0,2,7,0,0
+NS042-006914,10,One year,Fiber optic,80.71,831.71,,1,0,5,14,1,1
+NS042-007912,15,Month-to-month,None,43.3,631.12,Bank transfer,2,0,4,6,0,0
+NS042-003935,19,Month-to-month,DSL,50.9,1012.03,Electronic check,0,0,2,5,0,0
+NS042-006211,15,One year,None,24.6,353.08,Credit card,3,0,2,18,0,0
+NS042-005834,47,Month-to-month,DSL,63.73,2870.32,Electronic check,5,1,4,36,0,0
+NS042-005207,23,Two year,None,18.0,396.86,Bank transfer,0,0,4,30,1,1
+NS042-000600,14,Month-to-month,DSL,52.28,757.51,Electronic check,0,0,4,2,0,0
+NS042-006978,44,One year,DSL,52.03,2259.13,Bank transfer,0,0,5,5,0,0
+NS042-006596,3,Month-to-month,Fiber optic,107.43,314.53,Electronic check,1,0,5,6,1,1
+NS042-005592,11,One year,DSL,44.86,507.1,Electronic check,3,0,1,8,0,0
+NS042-003592,72,Two year,Fiber optic,72.61,5138.13,Bank transfer,1,1,2,6,0,0
+NS042-002383,6,Month-to-month,Fiber optic,62.81,395.66,Bank transfer,0,1,1,7,0,0
+NS042-002786,13,One year,DSL,29.73,373.04,Bank transfer,0,1,2,7,0,0
+NS042-000833,23,One year,DSL,21.86,495.15,Credit card,0,0,3,0,0,0
+NS042-001768,8,Month-to-month,DSL,61.51,467.51,Electronic check,0,0,4,0,0,0
+NS042-007185,26,Month-to-month,DSL,46.7,1123.71,Credit card,0,1,3,15,0,0
+NS042-005553,12,Month-to-month,Fiber optic,86.54,935.57,Mailed check,3,0,1,14,1,1
+NS042-006171,11,Month-to-month,Fiber optic,95.62,978.56,Credit card,0,0,1,11,1,1
+NS042-004424,4,One year,Fiber optic,78.41,321.42,Electronic check,1,1,1,8,0,1
+NS042-002392,17,Month-to-month,Fiber optic,62.01,1067.89,Credit card,0,1,1,4,1,1
+NS042-000051,21,Month-to-month,Fiber optic,81.86,1653.91,Electronic check,1,1,1,1,0,0
+NS042-000466,2,One year,DSL,59.09,120.52,Electronic check,1,0,2,0,0,0
+NS042-001964,49,One year,Fiber optic,72.16,3635.19,Electronic check,1,0,3,21,0,0
+NS042-003513,39,Two year,None,26.11,1001.43,Electronic check,1,0,2,21,1,0
+NS042-003768,15,One year,None,29.16,403.83,Bank transfer,3,0,1,17,0,0
+NS042-002881,35,Month-to-month,DSL,54.87,1862.4,Electronic check,3,0,4,4,1,1
+NS042-007240,43,One year,DSL,59.49,2475.14,Bank transfer,2,1,4,11,0,0
+NS042-007544,43,One year,Fiber optic,96.07,3734.0,Electronic check,1,0,4,7,0,0
+NS042-003041,21,Two year,Fiber optic,84.99,1628.0,Electronic check,2,1,3,3,0,0
+NS042-007051,18,Month-to-month,DSL,40.84,723.89,Bank transfer,1,0,4,0,0,0
+NS042-000575,18,Month-to-month,None,18.0,295.54,Electronic check,2,0,5,8,0,0
+NS042-000091,14,One year,DSL,54.56,755.94,Mailed check,2,0,1,6,1,1
+NS042-004583,10,Two year,DSL,59.41,619.79,Mailed check,1,0,5,5,0,0
+NS042-006063,8,Month-to-month,Fiber optic,87.11,709.23,Mailed check,0,1,3,7,0,0
+NS042-006958,10,Month-to-month,Fiber optic,94.07,850.39,Mailed check,1,0,5,5,1,1
+NS042-006052,43,Two year,None,35.73,1555.74,Electronic check,1,0,1,9,0,0
+NS042-006871,38,One year,Fiber optic,85.58,3360.9,Credit card,1,0,5,13,0,0
+NS042-001748,13,Month-to-month,DSL,53.43,688.52,Electronic check,2,0,4,20,0,0
+NS042-001565,42,Month-to-month,Fiber optic,89.49,3531.33,Bank transfer,0,0,4,11,0,0
+NS042-006967,39,Month-to-month,DSL,41.68,1557.62,Mailed check,2,0,5,19,0,0
+NS042-007220,48,Month-to-month,DSL,52.39,2418.78,Credit card,2,1,4,6,0,0
+NS042-003168,30,Month-to-month,None,28.65,791.4,Mailed check,3,0,1,4,0,0
+NS042-004355,9,One year,DSL,39.74,355.79,Bank transfer,0,0,4,12,0,0
+NS042-007378,16,Month-to-month,Fiber optic,91.04,1326.47,Electronic check,4,0,4,11,1,1
+NS042-000436,7,Month-to-month,Fiber optic,73.52,535.94,Credit card,1,0,4,11,0,0
+NS042-007981,35,Two year,None,32.4,1165.84,Electronic check,2,0,3,5,0,0
+NS042-005908,13,Month-to-month,Fiber optic,65.38,836.09,Bank transfer,0,0,3,27,0,0
+NS042-000364,42,One year,Fiber optic,102.5,4190.31,Electronic check,2,0,1,2,1,1
+NS042-006845,45,Month-to-month,None,18.0,784.87,Electronic check,1,0,4,5,0,0
+NS042-003828,5,Two year,DSL,53.69,257.96,Credit card,1,0,3,15,0,0
+NS042-005323,17,Month-to-month,Fiber optic,78.95,,Credit card,0,0,4,5,0,0
+NS042-003310,51,Two year,None,18.0,944.82,Electronic check,0,0,4,31,0,0
+NS042-006010,46,One year,Fiber optic,113.37,5454.4,Credit card,0,1,4,15,0,0
+NS042-003227,24,Month-to-month,Fiber optic,74.45,1640.15,Electronic check,2,1,4,3,1,1
+NS042-003165,21,One year,Fiber optic,76.93,1530.64,Electronic check,4,0,4,2,1,1
+NS042-007872,26,Month-to-month,None,18.0,437.29,Electronic check,1,0,2,19,0,0
+NS042-002177,7,Two year,None,28.25,181.76,Credit card,1,0,4,1,0,0
+NS042-006143,35,One year,DSL,76.8,2723.41,Credit card,3,0,2,22,0,0
+NS042-006206,25,Month-to-month,DSL,21.27,544.36,Credit card,1,0,4,0,0,0
+NS042-001428,54,One year,DSL,44.41,2432.97,Electronic check,0,1,5,1,0,0
+NS042-002399,72,One year,DSL,50.96,3441.73,Bank transfer,2,0,5,3,0,0
+NS042-003829,11,One year,None,39.93,456.15,Bank transfer,4,0,5,2,0,0
+NS042-000837,12,Two year,DSL,64.72,744.51,Mailed check,1,0,4,8,0,0
+NS042-007493,15,Month-to-month,DSL,62.27,901.15,Mailed check,1,0,3,4,0,0
+NS042-000381,3,Two year,DSL,49.3,153.49,Credit card,1,0,1,19,0,0
+NS042-002253,6,One year,Fiber optic,103.4,614.88,Credit card,2,0,3,16,1,1
+NS042-004545,11,Month-to-month,Fiber optic,79.57,815.02,Bank transfer,1,0,5,13,0,0
+NS042-002919,52,One year,None,18.0,847.37,Electronic check,0,0,3,6,0,0
+NS042-006853,36,Month-to-month,Fiber optic,100.97,3524.99,Mailed check,2,1,4,7,0,0
+NS042-006311,1,Two year,Fiber optic,72.04,74.09,Bank transfer,2,0,3,3,1,0
+NS042-007194,8,One year,Fiber optic,83.17,615.4,Mailed check,2,0,3,7,0,0
+NS042-002332,17,Two year,DSL,67.85,1077.53,Mailed check,3,0,2,4,1,1
+NS042-001000,6,Month-to-month,Fiber optic,89.19,538.26,Bank transfer,1,0,4,27,0,0
+NS042-006370,14,Two year,Fiber optic,90.14,1241.47,Electronic check,3,0,3,36,1,1
+NS042-002063,14,Month-to-month,DSL,46.49,663.88,Mailed check,1,0,1,8,0,0
+NS042-000235,17,Two year,Fiber optic,84.13,1501.36,Credit card,2,0,5,30,0,0
+NS042-001593,24,Month-to-month,Fiber optic,78.81,1819.32,Bank transfer,0,0,3,15,1,1
+NS042-006568,12,One year,None,18.0,207.99,Electronic check,3,1,1,7,0,0
+NS042-005842,19,Month-to-month,DSL,62.19,1110.84,Electronic check,1,0,2,0,1,1
+NS042-007841,2,Month-to-month,DSL,64.18,116.63,Electronic check,0,0,2,6,1,1
+NS042-004665,17,Month-to-month,Fiber optic,61.57,1075.5,Electronic check,0,0,3,11,0,0
+NS042-004311,45,One year,None,37.74,1577.99,Electronic check,2,0,4,33,0,0
+NS042-007518,7,Month-to-month,DSL,54.5,,Mailed check,3,0,3,16,0,0
+NS042-004077,24,One year,Fiber optic,75.26,1863.49,Electronic check,2,0,3,2,1,1
+NS042-003228,7,One year,DSL,40.74,283.18,Credit card,3,0,2,9,0,0
+NS042-000928,51,One year,Fiber optic,93.83,4403.18,Electronic check,2,1,3,24,0,0
+NS042-005181,27,Month-to-month,Fiber optic,75.55,1862.81,Credit card,1,0,3,5,1,1
+NS042-000117,31,One year,Fiber optic,88.09,2834.41,Mailed check,3,0,4,16,0,0
+NS042-001854,11,Two year,None,37.54,419.31,Electronic check,2,0,5,0,0,0
+NS042-003461,49,One year,DSL,44.54,1967.18,Credit card,3,0,4,8,0,0
+NS042-007766,36,One year,DSL,38.37,1446.24,Electronic check,2,0,1,16,0,0
+NS042-007176,67,Month-to-month,DSL,44.34,2972.8,Credit card,0,0,3,3,0,0
+NS042-007009,72,Month-to-month,None,18.0,1297.65,Credit card,2,0,4,18,0,0
+NS042-005009,3,Month-to-month,DSL,46.52,125.96,Bank transfer,1,0,1,3,0,0
+NS042-007206,6,Month-to-month,None,18.0,100.52,Mailed check,0,1,5,2,0,0
+NS042-001324,58,Month-to-month,Fiber optic,95.91,5598.71,Mailed check,2,0,4,2,0,0
+NS042-007988,9,One year,DSL,74.31,638.25,Electronic check,3,0,4,22,0,0
+NS042-004852,54,Two year,Fiber optic,77.07,3970.3,Bank transfer,2,1,1,9,0,0
+NS042-002272,19,One year,Fiber optic,77.08,1437.16,Credit card,0,0,3,11,0,0
+NS042-004711,11,Month-to-month,DSL,44.26,482.45,Credit card,2,0,1,30,1,1
+NS042-002178,32,Month-to-month,None,19.0,610.78,Electronic check,1,0,5,6,0,0
+NS042-005494,10,Two year,DSL,49.66,520.48,Credit card,0,0,2,4,0,0
+NS042-006302,23,Month-to-month,Fiber optic,98.89,2343.65,Mailed check,1,0,1,8,0,0
+NS042-003481,15,One year,None,18.0,262.52,Mailed check,1,0,4,2,0,0
+NS042-001903,27,Month-to-month,None,27.49,768.83,Electronic check,2,0,5,16,0,0
+NS042-005000,46,Month-to-month,DSL,61.57,2561.71,Bank transfer,0,1,5,23,0,0
+NS042-002668,47,One year,None,26.87,1169.19,Electronic check,1,0,2,25,0,0
+NS042-001574,10,Month-to-month,Fiber optic,81.22,784.94,Electronic check,3,0,4,7,0,0
+NS042-002335,44,One year,DSL,55.13,2426.11,Mailed check,0,1,1,10,0,0
+NS042-000142,72,Two year,DSL,70.73,5262.18,Mailed check,1,0,5,14,0,0
+NS042-007948,23,Month-to-month,DSL,34.5,756.89,Bank transfer,1,0,4,19,0,0
+NS042-004760,10,Month-to-month,DSL,56.34,548.86,Bank transfer,0,0,5,1,0,0
+NS042-002020,33,One year,None,24.1,749.69,Electronic check,1,0,1,8,0,0
+NS042-003420,12,Two year,Fiber optic,71.28,881.98,Bank transfer,2,0,5,2,0,0
+NS042-007821,61,One year,DSL,51.31,3166.79,Electronic check,2,0,1,14,0,0
+NS042-001619,27,Month-to-month,DSL,55.33,1544.47,Electronic check,0,1,5,62,0,0
+NS042-000729,4,Month-to-month,Fiber optic,98.28,411.55,Electronic check,1,0,1,7,1,1
+NS042-000867,23,One year,None,18.0,377.45,Credit card,5,0,3,24,0,0
+NS042-001410,34,Two year,None,31.42,1014.04,Electronic check,1,0,1,33,0,0
+NS042-002319,53,Two year,None,18.63,896.15,Electronic check,3,1,1,3,0,0
+NS042-001350,17,One year,None,36.61,604.26,Credit card,1,1,4,11,0,0
+NS042-001660,72,Month-to-month,DSL,41.97,2901.49,Electronic check,1,0,4,13,0,0
+NS042-002474,5,Month-to-month,DSL,69.82,332.47,Credit card,1,0,2,14,1,1
+NS042-004963,13,Month-to-month,DSL,53.15,689.61,Mailed check,2,0,2,17,1,1
+NS042-004985,66,Month-to-month,Fiber optic,87.55,5818.51,Bank transfer,1,0,1,9,0,0
+NS042-004095,23,Month-to-month,Fiber optic,79.87,1710.32,Electronic check,1,0,3,19,1,1
+NS042-002289,22,Month-to-month,None,18.0,363.1,Bank transfer,1,0,4,0,0,0
+NS042-006547,31,One year,Fiber optic,73.38,2174.13,Bank transfer,1,0,2,5,0,0
+NS042-006933,71,One year,DSL,36.97,2514.13,Bank transfer,1,0,2,25,0,0
+NS042-003472,25,One year,None,50.59,1156.05,Mailed check,3,0,5,2,0,0
+NS042-007129,1,Month-to-month,Fiber optic,71.27,68.08,Bank transfer,1,0,2,0,0,0
+NS042-000927,22,Two year,None,40.71,825.67,Credit card,0,0,4,11,0,0
+NS042-001391,14,Two year,DSL,65.21,889.1,Electronic check,1,0,1,15,0,0
+NS042-006932,43,One year,Fiber optic,79.0,3351.2,Credit card,1,0,4,34,0,0
+NS042-003801,60,Month-to-month,DSL,65.88,3755.39,Bank transfer,0,0,2,20,0,0
+NS042-002658,20,Month-to-month,DSL,49.47,907.76,Electronic check,0,0,2,2,0,0
+NS042-000863,36,One year,DSL,77.02,2675.35,Bank transfer,1,0,3,0,0,0
+NS042-004836,25,Month-to-month,Fiber optic,71.64,1686.64,Mailed check,1,0,2,23,1,1
+NS042-000709,27,Month-to-month,DSL,38.95,1069.84,Bank transfer,1,0,3,7,1,1
+NS042-007085,50,One year,None,38.6,1921.35,Electronic check,3,0,1,1,0,0
+NS042-007224,8,One year,Fiber optic,58.93,431.12,Electronic check,2,0,5,6,1,1
+NS042-007646,18,Month-to-month,Fiber optic,103.54,1846.08,Bank transfer,5,1,5,8,1,1
+NS042-000782,72,Month-to-month,Fiber optic,86.79,5987.7,Electronic check,0,0,3,15,1,1
+NS042-005949,45,One year,Fiber optic,91.52,4271.42,Electronic check,1,0,4,1,0,0
+NS042-002650,6,Two year,None,18.9,115.07,Bank transfer,1,0,3,4,0,0
+NS042-000274,18,One year,DSL,82.79,1455.35,Mailed check,3,0,1,36,1,1
+NS042-003914,19,Month-to-month,Fiber optic,84.29,1681.05,,1,0,1,27,0,1
+NS042-002914,58,Month-to-month,DSL,61.94,3622.69,Bank transfer,2,0,3,2,0,0
+NS042-001430,23,Two year,Fiber optic,93.97,2120.09,Bank transfer,0,0,3,12,0,0
+NS042-004416,23,Month-to-month,Fiber optic,78.78,1767.58,Bank transfer,0,0,3,5,0,0
+NS042-000591,60,Month-to-month,DSL,79.49,4627.19,Electronic check,2,0,3,8,1,1
+NS042-003423,35,Month-to-month,None,18.0,613.55,Credit card,2,0,1,4,0,1
+NS042-003585,20,Two year,None,29.01,560.25,Bank transfer,1,0,1,14,0,0
+NS042-002531,20,One year,DSL,66.42,1262.48,Bank transfer,2,1,1,2,1,1
+NS042-006802,19,Month-to-month,Fiber optic,66.07,1201.55,Bank transfer,1,0,2,9,0,0
+NS042-006414,68,Month-to-month,Fiber optic,94.41,5927.84,Credit card,1,0,1,26,0,1
+NS042-004429,62,Month-to-month,DSL,53.43,3271.52,Electronic check,3,0,1,33,1,1
+NS042-007787,72,Two year,DSL,43.53,3204.48,Electronic check,4,0,1,9,0,0
+NS042-004142,9,Month-to-month,Fiber optic,100.56,826.82,Electronic check,4,0,4,41,1,1
+NS042-005374,5,One year,DSL,24.47,123.84,Electronic check,3,0,1,16,0,0
+NS042-000666,28,Two year,DSL,38.12,1006.48,,0,0,1,20,0,0
+NS042-006477,45,Month-to-month,Fiber optic,83.15,3781.45,Electronic check,1,0,1,7,0,0
+NS042-004559,4,One year,Fiber optic,98.96,406.78,Credit card,0,0,4,29,1,1
+NS042-004418,51,Month-to-month,DSL,60.62,3052.54,Mailed check,2,0,5,11,0,0
+NS042-003675,46,Two year,None,18.0,754.84,Bank transfer,2,0,1,43,0,0
+NS042-002735,9,Month-to-month,DSL,58.92,508.52,Electronic check,1,0,1,8,0,0
+NS042-007216,37,One year,DSL,52.75,1989.8,Bank transfer,1,0,1,5,0,0
+NS042-006148,26,Two year,Fiber optic,90.45,2422.34,Mailed check,1,0,3,9,0,0
+NS042-003534,30,One year,None,33.48,1020.61,Credit card,1,1,4,9,0,0
+NS042-004202,8,Month-to-month,DSL,49.41,386.32,Bank transfer,0,0,3,6,0,0
+NS042-001743,72,Two year,DSL,55.43,4142.31,Credit card,0,0,5,4,0,0
+NS042-003393,30,Month-to-month,Fiber optic,82.86,2590.15,Electronic check,0,0,1,15,0,0
+NS042-002942,72,Two year,Fiber optic,70.96,5030.76,Electronic check,2,1,2,0,0,0
+NS042-001577,10,Two year,DSL,56.33,,,0,0,4,7,0,0
+NS042-004109,13,Month-to-month,None,32.32,423.53,Mailed check,1,0,5,37,0,0
+NS042-006908,13,Two year,Fiber optic,71.96,979.67,Credit card,4,0,3,18,0,0
+NS042-003267,34,One year,DSL,54.97,1852.45,Mailed check,1,0,5,13,0,0
+NS042-003029,7,Month-to-month,DSL,56.54,,Mailed check,0,1,4,17,0,0
+NS042-002810,61,Month-to-month,Fiber optic,81.59,4774.93,Mailed check,1,0,2,8,0,0
+NS042-005388,10,Month-to-month,None,38.92,405.42,Mailed check,3,0,5,46,1,1
+NS042-004608,12,Month-to-month,Fiber optic,89.22,1068.12,Bank transfer,0,0,3,11,0,0
+NS042-007556,44,Month-to-month,Fiber optic,54.27,2229.08,Bank transfer,2,0,2,9,0,1
+NS042-002724,8,Month-to-month,None,18.0,147.34,Electronic check,0,1,1,10,0,0
+NS042-005277,36,One year,DSL,58.05,2179.55,Electronic check,1,0,3,5,0,0
+NS042-002471,38,Two year,DSL,51.08,1844.14,Electronic check,1,0,3,10,0,0
+NS042-006071,31,Month-to-month,Fiber optic,87.59,2518.0,Bank transfer,2,0,1,4,1,1
+NS042-004869,18,One year,DSL,50.98,877.46,Mailed check,2,0,5,7,0,0
+NS042-007643,32,One year,None,49.3,1651.08,Mailed check,1,0,4,8,0,0
+NS042-006902,43,One year,DSL,46.23,1923.68,Mailed check,1,0,2,10,0,0
+NS042-004740,60,Month-to-month,DSL,57.0,3354.44,Electronic check,3,0,5,22,0,0
+NS042-002841,23,Month-to-month,Fiber optic,86.77,2052.19,Credit card,2,0,1,7,0,0
+NS042-002652,7,Two year,Fiber optic,91.09,626.26,Mailed check,1,0,4,11,0,0
+NS042-007313,34,One year,Fiber optic,100.51,3525.83,Electronic check,2,1,2,0,1,1
+NS042-005157,15,One year,Fiber optic,76.53,1200.99,Electronic check,0,0,3,6,0,0
+NS042-002361,25,Month-to-month,Fiber optic,71.47,1811.43,Electronic check,4,0,2,3,0,0
+NS042-001965,12,Month-to-month,DSL,47.05,548.07,Electronic check,3,0,3,16,1,1
+NS042-003520,16,Month-to-month,Fiber optic,81.91,1336.58,Electronic check,0,0,4,10,0,0
+NS042-001136,3,Month-to-month,DSL,51.01,148.03,Electronic check,0,0,3,3,1,1
+NS042-002790,9,Two year,DSL,63.38,552.96,Mailed check,1,0,3,26,0,0
+NS042-005253,17,Two year,None,40.65,690.37,Electronic check,4,1,3,7,0,0
+NS042-001293,8,Month-to-month,DSL,44.51,321.7,,1,0,2,7,0,0
+NS042-002713,15,Month-to-month,DSL,72.16,1061.27,,2,0,3,0,1,1
+NS042-007732,10,Month-to-month,Fiber optic,96.05,878.59,Bank transfer,3,0,4,6,1,1
+NS042-006188,4,One year,DSL,53.3,213.67,Credit card,3,0,4,8,0,0
+NS042-005238,10,Month-to-month,DSL,55.79,553.77,Credit card,3,0,5,4,1,1
+NS042-000618,32,Month-to-month,DSL,45.97,1452.95,Electronic check,3,0,4,7,1,0
+NS042-001845,23,One year,Fiber optic,73.93,1550.6,Electronic check,1,0,5,10,0,0
+NS042-007875,69,Month-to-month,None,33.26,2215.02,Bank transfer,1,1,1,10,0,0
+NS042-001280,33,Month-to-month,Fiber optic,107.93,3423.11,Electronic check,2,1,3,1,0,0
+NS042-005113,38,Two year,None,18.0,634.15,Bank transfer,1,1,2,4,0,0
+NS042-004320,7,Two year,Fiber optic,89.45,577.37,Credit card,2,1,5,8,0,0
+NS042-002023,18,Month-to-month,DSL,63.67,1049.81,Bank transfer,1,0,5,1,0,0
+NS042-000634,14,Month-to-month,DSL,51.58,651.32,Mailed check,5,0,4,0,0,0
+NS042-007884,59,Month-to-month,Fiber optic,80.22,4545.59,Electronic check,1,0,2,13,0,0
+NS042-006783,6,Month-to-month,DSL,53.15,302.68,Electronic check,3,0,3,2,0,1
+NS042-001899,9,Month-to-month,None,18.0,156.54,Bank transfer,0,0,3,12,1,1
+NS042-002628,5,Month-to-month,None,27.73,141.61,Mailed check,2,0,5,16,0,0
+NS042-003661,14,Two year,DSL,66.73,915.19,Electronic check,1,0,3,0,0,0
+NS042-003180,7,Two year,None,29.06,193.45,Mailed check,2,0,5,2,0,0
+NS042-000957,44,Month-to-month,DSL,74.14,2962.01,Credit card,1,0,5,6,0,0
+NS042-002827,18,Month-to-month,DSL,64.5,1174.58,Electronic check,0,1,4,12,1,0
+NS042-001545,37,Month-to-month,Fiber optic,97.73,3320.68,Bank transfer,2,0,1,2,1,1
+NS042-004986,8,One year,Fiber optic,77.23,611.07,Credit card,0,0,3,5,1,1
+NS042-004340,11,Month-to-month,Fiber optic,72.22,728.85,Bank transfer,0,1,2,29,0,0
+NS042-000864,21,Month-to-month,Fiber optic,85.76,1798.89,Electronic check,3,0,3,11,0,0
+NS042-000281,44,Month-to-month,None,47.97,2161.77,Credit card,2,0,4,14,0,0
+NS042-003114,30,Month-to-month,None,18.4,558.43,Electronic check,2,0,1,17,0,0
+NS042-000208,32,Month-to-month,None,21.65,658.03,Electronic check,2,1,4,11,0,1
+NS042-004107,20,One year,DSL,50.62,914.06,Electronic check,3,0,3,5,0,0
+NS042-000493,41,Month-to-month,Fiber optic,86.61,3229.62,Bank transfer,1,0,4,2,0,0
+NS042-007618,34,One year,DSL,61.7,1997.73,Electronic check,1,1,4,9,0,0
+NS042-007751,6,Month-to-month,DSL,41.86,232.37,Credit card,0,0,2,2,1,1
+NS042-007920,9,One year,DSL,45.13,413.4,Credit card,2,0,3,2,0,0
+NS042-005325,9,Month-to-month,DSL,45.39,,Mailed check,3,0,5,9,1,1
+NS042-001216,19,Month-to-month,None,36.59,637.57,Mailed check,5,1,4,28,0,1
+NS042-007355,26,Month-to-month,DSL,57.61,1359.2,Electronic check,0,0,1,11,0,0
+NS042-000491,51,One year,DSL,43.69,2102.18,Bank transfer,3,0,5,9,0,0
+NS042-001481,10,Month-to-month,None,35.19,364.25,Credit card,1,0,5,1,0,0
+NS042-001273,72,One year,Fiber optic,103.46,7618.9,Mailed check,0,1,5,10,0,0
+NS042-003362,29,One year,Fiber optic,57.67,1659.12,Mailed check,1,0,4,7,0,0
+NS042-004283,72,Month-to-month,None,25.37,1863.81,Credit card,1,0,2,13,0,0
+NS042-001562,25,Two year,None,26.54,690.55,Bank transfer,1,0,5,7,0,0
+NS042-005725,5,Two year,Fiber optic,89.58,434.64,Credit card,0,1,5,20,0,0
+NS042-006819,13,Two year,DSL,50.12,627.67,Mailed check,3,0,2,1,0,0
+NS042-003190,11,Month-to-month,Fiber optic,92.39,982.51,Credit card,2,0,5,34,1,1
+NS042-000597,17,One year,DSL,53.93,936.02,Credit card,4,0,3,23,0,0
+NS042-000623,13,Month-to-month,DSL,69.07,848.2,Electronic check,2,0,1,20,1,1
+NS042-000604,34,Two year,Fiber optic,75.1,2635.68,Electronic check,4,0,5,7,0,0
+NS042-006774,7,Month-to-month,None,21.31,148.01,Credit card,4,0,2,16,0,0
+NS042-003553,22,Month-to-month,None,18.0,366.4,Electronic check,1,0,2,15,0,0
+NS042-004801,71,Month-to-month,Fiber optic,84.7,5952.64,Bank transfer,1,0,4,14,0,0
+NS042-003570,32,One year,Fiber optic,68.64,2243.71,Electronic check,0,0,1,9,0,0
+NS042-004336,6,Month-to-month,DSL,43.49,256.91,Electronic check,1,0,5,13,1,1
+NS042-001177,8,Month-to-month,Fiber optic,97.7,705.48,Credit card,1,0,4,6,1,1
+NS042-001319,15,Two year,Fiber optic,71.74,1001.4,Electronic check,2,0,5,3,0,0
+NS042-005844,12,Month-to-month,DSL,39.77,459.14,,1,0,4,8,1,1
+NS042-002076,29,Two year,Fiber optic,82.84,2205.95,Electronic check,3,0,2,20,1,1
+NS042-000663,31,Month-to-month,Fiber optic,73.26,2228.19,Credit card,2,0,2,2,0,0
+NS042-003897,44,Month-to-month,DSL,36.44,1546.47,Credit card,0,1,3,5,0,0
+NS042-005124,11,One year,DSL,60.3,676.21,Electronic check,2,1,3,3,1,1
+NS042-006562,3,Month-to-month,DSL,58.54,173.89,Bank transfer,2,0,2,27,0,0
+NS042-004509,31,Month-to-month,None,51.01,1547.55,Bank transfer,0,0,3,7,0,0
+NS042-005294,11,One year,DSL,75.71,845.56,Bank transfer,0,0,5,8,0,0
+NS042-004669,30,Month-to-month,Fiber optic,99.68,2923.96,Mailed check,5,0,3,6,1,1
+NS042-004126,5,Month-to-month,Fiber optic,81.23,419.49,Electronic check,4,0,2,7,0,0
+NS042-000536,15,Month-to-month,Fiber optic,88.07,1351.14,Bank transfer,4,0,4,4,1,1
+NS042-007591,22,Two year,None,26.01,523.16,Electronic check,1,0,3,3,0,0
+NS042-002540,17,Month-to-month,Fiber optic,84.38,1359.24,Mailed check,0,0,5,3,1,1
+NS042-006577,71,One year,None,18.0,1245.64,Electronic check,2,0,5,7,0,0
+NS042-006822,26,Month-to-month,DSL,74.35,1847.05,Mailed check,1,0,3,15,0,0
+NS042-003475,33,Month-to-month,Fiber optic,82.72,2829.2,Electronic check,1,1,4,22,0,1
+NS042-001937,67,One year,DSL,49.71,3207.07,Bank transfer,0,0,3,10,0,0
+NS042-002420,16,Month-to-month,Fiber optic,77.48,,Electronic check,1,0,2,46,1,1
+NS042-006355,19,Month-to-month,Fiber optic,87.07,1524.52,Bank transfer,3,0,3,3,1,1
+NS042-006724,1,Month-to-month,DSL,68.29,62.99,Credit card,1,0,5,17,0,0
+NS042-006144,9,One year,None,20.65,187.75,,1,0,1,8,0,0
+NS042-006566,28,One year,DSL,58.83,1569.19,Bank transfer,1,0,1,6,0,0
+NS042-000890,20,Month-to-month,Fiber optic,96.28,1952.81,Credit card,2,0,3,1,1,1
+NS042-004855,7,Two year,None,29.13,205.48,Electronic check,1,0,4,10,0,0
+NS042-002483,13,Month-to-month,Fiber optic,74.48,958.62,Electronic check,2,0,4,20,1,1
+NS042-006806,33,Month-to-month,DSL,49.9,1515.33,Credit card,2,0,1,5,0,0
+NS042-007625,15,Month-to-month,Fiber optic,90.06,1282.73,Electronic check,0,0,1,5,0,0
+NS042-005458,3,Month-to-month,None,40.26,118.17,Mailed check,4,0,1,14,1,1
+NS042-002768,11,Two year,DSL,33.0,352.65,Electronic check,2,0,2,10,0,0
+NS042-004892,19,Month-to-month,Fiber optic,84.5,1649.99,Bank transfer,3,0,1,2,1,1
+NS042-004166,15,Month-to-month,Fiber optic,87.67,1344.75,Mailed check,1,0,5,14,1,1
+NS042-003983,33,Month-to-month,Fiber optic,97.42,3194.86,Electronic check,1,0,3,9,0,0
+NS042-002702,18,Month-to-month,Fiber optic,104.31,1852.08,Electronic check,0,0,4,2,1,1
+NS042-004910,44,Month-to-month,Fiber optic,111.33,4839.09,Electronic check,2,0,4,7,1,1
+NS042-002121,27,Month-to-month,Fiber optic,95.82,2433.78,Bank transfer,2,0,4,14,0,0
+NS042-000060,15,One year,DSL,50.54,709.26,Electronic check,0,0,2,10,0,0
+NS042-000826,17,One year,Fiber optic,108.6,1676.76,Bank transfer,2,1,3,4,0,0
+NS042-003514,22,Two year,None,23.38,516.12,Credit card,1,0,5,9,0,0
+NS042-001985,9,Two year,None,22.38,201.43,Electronic check,0,0,2,5,0,0
+NS042-006676,31,Month-to-month,Fiber optic,99.37,2995.33,Credit card,1,0,5,43,1,1
+NS042-003581,25,One year,Fiber optic,78.53,1909.5,Electronic check,2,0,5,14,0,0
+NS042-007343,5,Month-to-month,Fiber optic,98.56,504.32,Credit card,0,0,3,4,1,1
+NS042-004269,26,One year,DSL,46.49,1233.83,Electronic check,3,0,5,0,0,0
+NS042-000040,23,Month-to-month,DSL,75.62,1822.91,Electronic check,2,0,3,9,0,0
+NS042-006458,21,Month-to-month,Fiber optic,68.45,1484.01,Electronic check,0,0,2,3,0,0
+NS042-006350,27,One year,Fiber optic,86.06,2327.1,Electronic check,1,0,4,10,0,0
+NS042-004246,30,Two year,DSL,51.56,1464.86,Credit card,1,0,1,1,0,0
+NS042-001065,22,Two year,Fiber optic,84.2,1772.55,Electronic check,1,0,3,12,1,1
+NS042-005888,21,Two year,None,41.0,817.23,Mailed check,1,0,4,12,0,0
+NS042-005254,16,One year,DSL,47.61,788.06,Mailed check,4,0,5,12,1,1
+NS042-007535,22,Two year,None,18.0,370.53,Credit card,2,0,4,15,0,0
+NS042-005575,33,Month-to-month,DSL,59.18,2031.69,,1,0,1,25,1,1
+NS042-000497,33,One year,DSL,44.22,1486.31,Credit card,3,0,5,40,0,0
+NS042-003278,50,Month-to-month,Fiber optic,84.32,4278.19,Mailed check,1,0,4,48,1,1
+NS042-002207,12,Month-to-month,None,18.0,205.58,Mailed check,2,1,2,15,0,0
+NS042-004449,30,Month-to-month,DSL,59.15,1624.37,Electronic check,1,1,1,15,0,0
+NS042-003308,44,One year,Fiber optic,103.73,4368.23,Credit card,2,0,4,2,0,0
+NS042-004493,20,Month-to-month,DSL,43.81,877.48,,1,0,2,7,0,0
+NS042-000514,41,Month-to-month,DSL,60.1,2448.24,Electronic check,1,0,4,0,0,0
+NS042-003847,37,One year,None,22.22,757.73,Electronic check,2,1,2,22,0,0
+NS042-006058,12,Two year,Fiber optic,95.0,1040.57,Electronic check,0,0,5,1,0,0
+NS042-003650,11,Month-to-month,Fiber optic,83.0,870.18,Electronic check,0,0,1,9,0,0
+NS042-000785,10,Month-to-month,Fiber optic,93.62,961.83,Credit card,2,0,4,3,1,1
+NS042-001505,5,Month-to-month,None,32.21,147.07,Electronic check,1,1,5,2,0,0
+NS042-005645,72,Month-to-month,DSL,51.3,3726.98,Credit card,0,0,5,11,0,0
+NS042-003304,70,One year,DSL,67.99,4491.0,Credit card,2,0,5,3,0,0
+NS042-006964,22,Month-to-month,DSL,28.4,634.66,Bank transfer,2,1,3,1,0,0
+NS042-007813,15,Month-to-month,DSL,50.62,739.39,Mailed check,0,0,1,10,0,0
+NS042-006424,29,Month-to-month,Fiber optic,63.32,1671.45,Electronic check,1,0,4,13,0,0
+NS042-006714,30,One year,DSL,34.33,980.29,Bank transfer,0,0,5,9,0,0
+NS042-007554,20,One year,Fiber optic,82.88,1497.71,Electronic check,0,0,3,16,0,0
+NS042-004321,72,One year,DSL,52.79,3653.45,Electronic check,0,0,3,4,0,0
+NS042-002143,27,Two year,None,19.05,493.94,Credit card,1,0,1,9,0,0
+NS042-004777,8,Month-to-month,Fiber optic,77.38,558.75,Mailed check,0,0,4,2,0,0
+NS042-007273,5,Month-to-month,Fiber optic,68.22,324.46,Electronic check,2,1,1,2,1,1
+NS042-002119,2,Month-to-month,Fiber optic,69.11,125.17,Electronic check,3,0,4,18,1,1
+NS042-000228,18,One year,Fiber optic,89.44,1478.11,Credit card,0,0,5,17,1,1
+NS042-006876,16,Month-to-month,Fiber optic,84.1,1336.5,Bank transfer,2,0,5,11,1,1
+NS042-002096,43,Month-to-month,Fiber optic,90.05,4014.73,Mailed check,2,0,4,1,1,1
+NS042-005156,29,Month-to-month,Fiber optic,82.8,2257.46,Electronic check,5,0,2,4,1,1
+NS042-001771,2,One year,DSL,60.0,115.37,Mailed check,1,0,1,1,0,0
+NS042-004703,12,Month-to-month,Fiber optic,75.92,945.89,Mailed check,1,1,5,18,1,1
+NS042-007481,10,Two year,Fiber optic,79.43,744.09,Electronic check,0,0,5,10,0,0
+NS042-003791,9,Month-to-month,Fiber optic,84.34,725.46,Bank transfer,0,0,2,0,0,0
+NS042-000677,15,Month-to-month,DSL,45.49,685.86,Electronic check,2,0,4,7,0,0
+NS042-002412,19,Month-to-month,DSL,46.02,858.34,Electronic check,3,0,3,8,1,1
+NS042-007384,58,Month-to-month,DSL,45.89,2468.04,Bank transfer,1,0,4,1,0,0
+NS042-005128,72,Two year,Fiber optic,86.71,5947.26,Credit card,2,0,1,8,0,0
+NS042-001690,72,One year,Fiber optic,81.0,5429.24,Credit card,0,0,1,29,0,0
+NS042-003699,25,Month-to-month,None,31.26,727.1,,1,0,4,18,0,0
+NS042-007311,34,Month-to-month,Fiber optic,85.96,2714.82,Credit card,0,1,3,1,1,1
+NS042-004748,29,Two year,None,48.06,1351.19,Bank transfer,0,0,5,10,0,0
+NS042-002723,15,Month-to-month,DSL,31.59,472.9,Electronic check,1,1,2,24,0,0
+NS042-001864,17,One year,Fiber optic,70.34,1113.62,Electronic check,0,0,3,4,0,0
+NS042-003657,38,Month-to-month,DSL,34.54,1277.18,Mailed check,2,0,5,3,0,0
+NS042-006969,22,One year,Fiber optic,86.48,1894.7,Credit card,1,0,2,4,0,0
+NS042-001609,72,Month-to-month,Fiber optic,89.48,5826.37,Electronic check,1,0,4,20,0,0
+NS042-006179,17,Month-to-month,DSL,80.03,1228.06,Credit card,3,0,5,4,1,1
+NS042-005445,52,Month-to-month,Fiber optic,70.62,3769.74,Mailed check,0,0,2,2,1,1
+NS042-003686,71,Month-to-month,Fiber optic,92.15,6145.33,Credit card,1,0,3,4,0,0
+NS042-005180,13,One year,DSL,64.34,850.96,Electronic check,0,1,2,1,0,0
+NS042-002008,8,Month-to-month,DSL,60.8,505.2,Electronic check,1,0,5,5,0,0
+NS042-006357,43,Two year,DSL,56.91,2442.06,Electronic check,2,0,2,18,0,0
+NS042-000301,37,Month-to-month,DSL,51.01,1802.63,Electronic check,5,0,2,0,1,1
+NS042-004236,7,Month-to-month,DSL,49.96,324.59,Bank transfer,1,0,4,25,1,1
+NS042-002553,22,Two year,None,34.05,745.21,Electronic check,0,0,2,3,0,0
+NS042-003523,9,Month-to-month,Fiber optic,67.46,592.58,Mailed check,2,0,2,25,1,1
+NS042-004385,15,Two year,Fiber optic,83.29,1244.76,Credit card,2,0,4,18,0,0
+NS042-007800,6,Month-to-month,Fiber optic,77.63,481.29,Electronic check,2,0,4,2,0,0
+NS042-003709,72,One year,Fiber optic,83.21,5967.03,Bank transfer,0,0,3,16,0,0
+NS042-006756,21,One year,Fiber optic,81.9,1569.43,Electronic check,2,0,3,2,1,1
+NS042-002507,18,Two year,Fiber optic,78.23,1345.59,Electronic check,2,0,3,14,0,0
+NS042-004019,23,One year,Fiber optic,77.64,1810.53,Mailed check,1,0,3,8,0,0
+NS042-007140,28,Month-to-month,DSL,52.93,1496.99,Electronic check,1,0,3,23,1,1
+NS042-003388,32,Month-to-month,None,45.14,1423.29,Electronic check,1,0,1,43,0,0
+NS042-000128,9,Month-to-month,Fiber optic,75.57,683.37,Electronic check,2,0,4,20,1,1
+NS042-005922,55,One year,Fiber optic,78.05,4345.95,Electronic check,0,1,1,20,1,1
+NS042-000805,12,Month-to-month,Fiber optic,74.29,928.97,Mailed check,2,0,1,40,0,0
+NS042-006224,30,Month-to-month,DSL,67.3,2090.66,Credit card,2,0,2,4,0,0
+NS042-002673,12,Month-to-month,DSL,71.19,865.24,Electronic check,2,1,3,9,0,0
+NS042-006498,4,Month-to-month,Fiber optic,96.06,379.88,Credit card,2,0,3,35,1,1
+NS042-002864,26,Month-to-month,None,28.9,694.81,Bank transfer,3,0,2,37,0,0
+NS042-001571,24,One year,Fiber optic,70.46,1670.68,Bank transfer,3,0,4,8,0,0
+NS042-006529,13,Month-to-month,Fiber optic,47.91,601.47,,0,0,3,3,0,0
+NS042-002035,22,One year,DSL,50.22,1158.87,Credit card,1,1,1,3,0,0
+NS042-006729,38,One year,DSL,62.56,2372.01,Mailed check,4,0,2,3,0,0
+NS042-004958,7,Month-to-month,None,30.8,212.81,Mailed check,1,0,2,4,0,0
+NS042-005429,16,One year,Fiber optic,92.84,1405.43,Electronic check,2,0,3,5,0,0
+NS042-006669,10,Two year,Fiber optic,77.7,757.84,Bank transfer,2,0,2,18,0,0
+NS042-006154,7,Month-to-month,Fiber optic,112.77,825.66,Mailed check,1,0,2,9,1,1
+NS042-001774,34,One year,Fiber optic,72.96,2342.15,,1,0,3,3,0,0
+NS042-000576,30,Two year,DSL,53.74,1675.79,Electronic check,3,1,3,10,0,0
+NS042-004806,14,Month-to-month,Fiber optic,71.32,944.12,Electronic check,3,0,3,11,0,0
+NS042-006799,38,Month-to-month,DSL,74.27,2686.02,Credit card,4,0,1,2,1,1
+NS042-003419,72,Two year,DSL,46.81,3463.98,Mailed check,1,0,4,3,0,0
+NS042-005400,8,One year,Fiber optic,101.78,770.3,Credit card,3,0,3,8,0,0
+NS042-000899,27,Month-to-month,DSL,47.19,1212.97,Bank transfer,0,0,3,10,0,0
+NS042-004905,72,One year,None,18.0,1168.3,Electronic check,3,0,1,4,0,0
+NS042-005771,14,Two year,Fiber optic,84.25,1130.98,Mailed check,1,0,5,1,0,0
+NS042-004781,21,Two year,Fiber optic,80.7,1737.66,Electronic check,2,0,2,16,0,1
+NS042-000642,12,Month-to-month,None,41.38,503.29,Bank transfer,0,0,3,23,0,0
+NS042-001678,16,Two year,DSL,49.61,800.16,Electronic check,2,0,5,7,0,0
+NS042-001695,33,Month-to-month,DSL,56.73,1808.43,Electronic check,3,0,2,10,0,0
+NS042-005393,72,Month-to-month,DSL,72.8,5162.24,Mailed check,2,0,2,2,0,0
+NS042-000639,19,Two year,DSL,55.65,1061.25,Electronic check,3,0,1,1,0,0
+NS042-002345,19,Month-to-month,DSL,70.61,1311.16,Credit card,0,0,4,1,1,1
+NS042-006829,13,One year,None,32.59,431.57,Bank transfer,1,0,3,2,0,0
+NS042-007406,19,Two year,DSL,41.84,756.95,Mailed check,0,0,2,8,0,0
+NS042-006016,34,Month-to-month,DSL,43.62,1522.65,Mailed check,2,0,2,8,0,0
+NS042-004804,19,Two year,Fiber optic,73.99,1278.12,Electronic check,3,0,1,2,0,0
+NS042-005665,5,One year,None,24.6,127.19,Credit card,1,0,5,7,0,0
+NS042-002885,21,Month-to-month,Fiber optic,83.52,1838.87,Electronic check,1,0,3,9,1,1
+NS042-001983,23,Month-to-month,None,26.12,549.32,Electronic check,0,0,3,11,0,0
+NS042-000854,37,Month-to-month,None,20.58,744.32,Credit card,1,0,4,10,0,0
+NS042-007580,23,Month-to-month,Fiber optic,74.18,1690.23,Bank transfer,2,0,4,22,0,0
+NS042-005779,26,Month-to-month,Fiber optic,85.55,2072.76,Electronic check,1,0,1,16,1,1
+NS042-006064,40,Month-to-month,Fiber optic,67.37,2673.0,Credit card,1,0,1,1,0,0
+NS042-003409,63,Month-to-month,Fiber optic,88.56,5147.22,Mailed check,3,0,4,9,0,0
+NS042-004051,9,One year,Fiber optic,88.98,730.02,Mailed check,3,0,4,12,0,0
+NS042-000876,9,Month-to-month,DSL,65.56,570.17,Mailed check,1,0,1,31,0,0
+NS042-007173,72,One year,DSL,52.69,3945.38,Credit card,2,0,2,4,0,0
+NS042-003450,7,One year,Fiber optic,79.52,567.39,Mailed check,0,0,5,20,0,0
+NS042-002105,31,One year,None,25.37,814.59,Credit card,1,0,3,5,0,0
+NS042-004004,5,Month-to-month,DSL,61.85,300.27,Mailed check,2,0,3,4,0,0
+NS042-000595,1,Month-to-month,Fiber optic,76.5,76.34,Bank transfer,1,0,3,15,1,1
+NS042-005817,30,Month-to-month,DSL,68.73,2077.75,Credit card,3,0,3,18,0,0
+NS042-003386,5,Month-to-month,Fiber optic,91.11,443.6,Electronic check,1,0,4,5,0,0
+NS042-007478,57,Month-to-month,DSL,55.07,3106.38,Credit card,2,0,2,68,0,0
+NS042-002242,52,Month-to-month,Fiber optic,94.99,5074.39,Bank transfer,2,0,4,13,0,0
+NS042-002314,12,Month-to-month,DSL,54.88,608.61,Credit card,1,0,4,22,0,0
+NS042-006222,14,One year,DSL,50.76,641.84,Electronic check,0,0,3,0,1,0
+NS042-001268,6,Month-to-month,DSL,52.36,320.0,Electronic check,2,0,5,20,1,1
+NS042-004830,10,One year,None,40.28,394.27,Electronic check,1,1,3,0,0,0
+NS042-001255,66,Two year,None,25.62,1763.38,Mailed check,0,0,3,13,0,0
+NS042-004154,28,One year,Fiber optic,83.07,2350.43,Mailed check,2,0,5,9,1,1
+NS042-000979,35,Month-to-month,None,38.92,1324.65,Bank transfer,1,0,3,6,0,0
+NS042-000835,38,One year,Fiber optic,95.58,3293.86,Bank transfer,1,0,2,3,1,1
+NS042-004086,24,Month-to-month,None,29.32,730.93,Electronic check,2,0,3,5,0,0
+NS042-004679,47,Two year,None,18.32,817.44,Electronic check,3,0,1,14,0,0
+NS042-000013,29,Two year,Fiber optic,86.76,2616.99,Credit card,4,0,1,13,1,1
+NS042-005797,41,Two year,DSL,51.91,2125.81,Electronic check,1,0,2,6,0,0
+NS042-003453,6,Month-to-month,DSL,38.7,211.87,Electronic check,1,0,5,7,0,0
+NS042-002800,31,Two year,DSL,40.54,1318.51,Mailed check,2,0,3,14,0,0
+NS042-000188,36,One year,Fiber optic,79.1,2835.53,Electronic check,3,0,4,6,1,1
+NS042-005931,20,Month-to-month,DSL,40.13,838.85,Credit card,0,0,5,2,0,0
+NS042-000382,4,One year,None,18.0,68.6,Electronic check,3,0,3,4,0,0
+NS042-002135,35,Month-to-month,DSL,47.21,1534.36,Electronic check,2,0,2,4,0,0
+NS042-001900,19,One year,Fiber optic,93.01,1757.28,Bank transfer,3,1,5,25,1,1
+NS042-006353,48,Month-to-month,Fiber optic,97.22,4816.82,Bank transfer,2,0,3,8,0,0
+NS042-007251,16,Month-to-month,None,20.73,326.29,Credit card,1,0,2,14,0,0
+NS042-007836,17,Month-to-month,DSL,51.55,807.18,Bank transfer,2,1,1,14,0,0
+NS042-001859,12,Month-to-month,Fiber optic,89.58,1008.2,Credit card,2,0,1,2,1,1
+NS042-003820,38,One year,Fiber optic,79.51,2995.71,Mailed check,3,0,5,24,0,0
+NS042-007236,20,Month-to-month,Fiber optic,85.6,1651.09,Electronic check,1,1,4,5,1,1
+NS042-003328,48,Month-to-month,Fiber optic,78.18,3750.8,Mailed check,0,1,4,19,0,0
+NS042-006349,7,One year,None,24.58,160.71,Electronic check,0,0,4,2,0,0
+NS042-007210,39,Month-to-month,DSL,68.48,2550.66,Electronic check,3,0,2,3,0,0
+NS042-002416,15,Month-to-month,Fiber optic,91.15,1412.18,Mailed check,1,0,2,1,1,1
+NS042-006611,5,Month-to-month,Fiber optic,90.7,472.64,Credit card,1,0,1,4,1,1
+NS042-000448,6,Month-to-month,DSL,61.56,370.36,Electronic check,0,0,1,3,0,0
+NS042-005052,21,One year,Fiber optic,100.37,2134.78,Credit card,1,0,4,16,1,1
+NS042-001840,29,Month-to-month,None,37.41,995.47,Mailed check,0,0,2,2,0,0
+NS042-003263,22,Month-to-month,None,29.12,646.18,Mailed check,0,0,4,7,0,0
+NS042-004041,19,One year,DSL,54.04,967.65,Electronic check,1,0,1,17,1,1
+NS042-000844,25,Month-to-month,None,18.0,456.95,Credit card,0,0,5,8,0,0
+NS042-007627,34,Two year,Fiber optic,81.81,2606.8,Credit card,1,0,3,7,0,0
+NS042-006101,39,Month-to-month,Fiber optic,88.5,3145.45,Bank transfer,1,0,3,38,0,0
+NS042-007609,31,Two year,DSL,51.36,1523.29,Credit card,2,0,4,5,0,0
+NS042-001304,20,Two year,Fiber optic,95.91,2003.82,Credit card,0,0,4,3,0,0
+NS042-001373,56,Two year,None,27.33,1418.17,Bank transfer,2,0,5,6,0,0
+NS042-004485,5,Month-to-month,None,25.41,129.13,,1,0,3,6,0,0
+NS042-001197,7,One year,Fiber optic,71.46,491.97,Credit card,4,1,1,5,1,1
+NS042-002252,55,Month-to-month,DSL,37.38,1881.36,Electronic check,2,0,4,6,1,1
+NS042-000909,8,Month-to-month,None,27.16,217.23,Electronic check,0,0,3,2,0,0
+NS042-004040,52,Month-to-month,None,18.0,937.64,Mailed check,2,0,1,19,0,0
+NS042-003655,15,Month-to-month,None,40.5,599.76,Electronic check,1,0,4,27,1,1
+NS042-002731,14,Month-to-month,Fiber optic,81.68,1194.75,Electronic check,0,1,5,22,1,1
+NS042-000809,7,Two year,None,18.0,132.26,Mailed check,2,0,1,0,0,0
+NS042-002007,45,Month-to-month,Fiber optic,87.0,3828.2,Credit card,2,0,4,5,0,0
+NS042-005880,72,Month-to-month,DSL,59.46,4042.06,Credit card,1,0,1,25,1,0
+NS042-003050,21,Two year,Fiber optic,78.86,1554.75,Bank transfer,1,0,2,43,0,0
+NS042-004628,36,Month-to-month,DSL,51.99,1816.49,Bank transfer,1,0,3,15,0,0
+NS042-002654,46,Month-to-month,Fiber optic,104.0,4342.45,Mailed check,1,0,4,18,1,1
+NS042-007289,59,Month-to-month,Fiber optic,90.38,4861.02,Bank transfer,3,1,3,4,1,1
+NS042-002522,18,Month-to-month,Fiber optic,113.8,1855.61,Electronic check,0,0,4,14,1,1
+NS042-000029,20,One year,Fiber optic,101.6,1959.96,Electronic check,2,0,1,11,1,1
+NS042-003512,12,Two year,DSL,74.53,857.04,Bank transfer,1,0,4,2,0,0
+NS042-002358,13,Two year,Fiber optic,89.45,1144.74,Electronic check,0,1,5,1,0,0
+NS042-004517,4,Month-to-month,None,20.67,78.62,Electronic check,0,0,4,14,0,0
+NS042-001245,42,Month-to-month,DSL,78.41,2995.24,Electronic check,2,0,5,13,0,0
+NS042-000948,53,Two year,DSL,60.71,2900.41,,2,1,3,11,0,0
+NS042-000934,70,One year,None,30.55,2153.09,Bank transfer,1,0,3,10,0,0
+NS042-006070,72,Two year,Fiber optic,78.92,5376.4,Electronic check,2,0,5,3,0,0
+NS042-007577,66,Month-to-month,DSL,49.39,3271.38,Credit card,1,0,5,1,0,0
+NS042-006579,19,Two year,None,30.35,568.38,Electronic check,2,0,3,3,1,1
+NS042-002940,54,Two year,DSL,46.92,2585.59,Bank transfer,1,0,3,2,0,0
+NS042-003349,15,Month-to-month,None,31.25,422.59,Electronic check,1,1,1,1,0,0
+NS042-000414,34,Month-to-month,DSL,43.95,1544.25,Credit card,5,1,4,20,1,1
+NS042-006511,67,Month-to-month,DSL,63.74,3918.43,,1,0,1,0,0,0
+NS042-004160,21,Month-to-month,Fiber optic,97.78,2083.0,Electronic check,1,0,4,5,1,1
+NS042-002074,7,Month-to-month,DSL,53.71,365.87,,1,0,3,9,1,1
+NS042-005850,58,Two year,DSL,40.96,2281.24,Mailed check,3,1,4,1,0,0
+NS042-001164,13,Month-to-month,Fiber optic,75.17,953.71,Credit card,0,0,3,6,0,0
+NS042-001479,25,Month-to-month,DSL,41.03,940.47,Electronic check,1,1,4,6,0,0
+NS042-005329,23,Month-to-month,Fiber optic,78.82,1894.06,Bank transfer,0,1,4,8,1,1
+NS042-000327,12,Month-to-month,DSL,24.8,310.55,Credit card,1,0,3,2,0,0
+NS042-006921,26,One year,DSL,55.25,1307.01,Electronic check,1,0,4,9,0,0
+NS042-006129,18,Month-to-month,DSL,46.77,795.51,Mailed check,3,0,4,3,0,0
+NS042-007181,59,Month-to-month,None,22.21,1239.07,,2,0,2,17,0,0
+NS042-004149,22,Month-to-month,Fiber optic,85.72,1746.75,Mailed check,1,0,3,6,1,1
+NS042-003095,4,Month-to-month,None,36.91,139.99,Mailed check,2,0,1,27,0,0
+NS042-001235,6,Month-to-month,DSL,55.94,320.53,Credit card,2,0,1,1,1,1
+NS042-000351,44,Month-to-month,DSL,43.27,1885.77,Mailed check,3,0,1,0,0,0
+NS042-006065,21,Two year,Fiber optic,71.04,1398.98,Credit card,2,0,5,4,0,0
+NS042-002189,26,Two year,DSL,51.45,1394.84,Mailed check,1,0,3,2,0,0
+NS042-002235,69,Two year,DSL,58.72,4206.34,Bank transfer,2,0,4,23,0,0
+NS042-001242,54,Month-to-month,Fiber optic,104.07,5147.03,Credit card,1,0,4,5,0,0
+NS042-000401,24,Two year,None,18.0,452.5,Mailed check,2,0,4,61,0,0
+NS042-007943,18,Month-to-month,Fiber optic,68.53,1227.17,Electronic check,0,0,5,15,0,0
+NS042-007911,11,Month-to-month,Fiber optic,83.34,927.37,Electronic check,2,0,2,6,1,1
+NS042-007242,72,One year,None,41.91,2991.35,Credit card,0,0,3,7,0,0
+NS042-004187,27,Month-to-month,Fiber optic,64.71,1825.75,Credit card,2,0,2,28,0,0
+NS042-004093,9,Month-to-month,None,26.85,243.87,Electronic check,1,0,4,5,0,0
+NS042-004780,53,Month-to-month,DSL,62.89,3496.97,Mailed check,1,0,5,10,0,0
+NS042-001875,23,One year,Fiber optic,69.55,1503.03,Mailed check,2,0,3,11,1,1
+NS042-005447,13,Month-to-month,Fiber optic,85.13,1135.81,Mailed check,1,0,5,0,0,0
+NS042-000362,30,Month-to-month,Fiber optic,74.27,2210.58,Bank transfer,5,0,5,29,0,0
+NS042-006636,4,Month-to-month,Fiber optic,75.87,293.56,Electronic check,2,0,5,8,0,0
+NS042-004803,31,Month-to-month,Fiber optic,117.25,3494.14,Bank transfer,1,0,1,5,0,0
+NS042-004752,24,Month-to-month,Fiber optic,95.5,2331.35,Mailed check,0,0,1,6,1,0
+NS042-002071,21,Month-to-month,Fiber optic,86.2,1716.59,Bank transfer,1,0,2,1,0,1
+NS042-003556,12,Month-to-month,Fiber optic,85.65,952.87,Bank transfer,1,0,4,7,0,0
+NS042-002484,11,Two year,Fiber optic,87.36,991.83,Mailed check,0,0,4,26,0,0
+NS042-003374,28,Month-to-month,Fiber optic,53.34,1421.19,Bank transfer,3,0,2,9,0,0
+NS042-001947,17,Two year,DSL,49.74,871.61,Mailed check,1,1,1,10,0,0
+NS042-002745,21,One year,DSL,50.0,1093.83,Credit card,2,0,5,25,0,0
+NS042-001669,24,Two year,None,31.93,709.05,Credit card,2,1,4,6,0,0
+NS042-002114,19,Month-to-month,Fiber optic,79.43,1532.14,Credit card,3,0,4,12,1,1
+NS042-005130,18,Month-to-month,DSL,52.95,977.55,Bank transfer,1,0,4,3,0,0
+NS042-007152,15,Two year,DSL,59.7,903.9,Electronic check,0,0,3,3,0,0
+NS042-007380,15,Month-to-month,DSL,37.33,533.51,Bank transfer,3,0,2,16,1,1
+NS042-001009,35,Month-to-month,Fiber optic,89.8,3047.27,Bank transfer,0,1,2,3,0,0
+NS042-007793,47,Month-to-month,None,18.0,849.31,Bank transfer,2,0,2,14,0,0
+NS042-001706,7,Month-to-month,Fiber optic,78.53,564.3,Electronic check,2,0,5,15,0,0
+NS042-007081,13,Two year,None,19.8,235.06,Bank transfer,4,0,1,1,0,0
+NS042-003729,26,One year,Fiber optic,71.34,1786.93,Electronic check,2,0,4,61,0,0
+NS042-006560,43,Month-to-month,Fiber optic,97.05,3984.22,Electronic check,6,0,5,6,1,1
+NS042-000523,33,One year,Fiber optic,53.24,1614.7,Bank transfer,1,0,2,6,0,0
+NS042-001538,31,Two year,Fiber optic,93.16,2648.13,Credit card,0,1,1,8,1,1
+NS042-007293,27,Month-to-month,Fiber optic,88.11,2363.04,Electronic check,1,0,2,12,0,0
+NS042-000978,27,Month-to-month,Fiber optic,75.15,1900.14,Bank transfer,1,0,3,3,0,0
+NS042-005730,72,Month-to-month,Fiber optic,71.01,4974.49,Credit card,1,0,5,12,1,1
+NS042-000725,32,Month-to-month,DSL,64.97,1886.6,Bank transfer,2,0,4,11,1,1
+NS042-005642,41,One year,None,32.13,1197.5,Electronic check,0,0,3,0,0,0
+NS042-002859,24,Month-to-month,DSL,46.96,1101.98,Electronic check,0,0,4,0,0,0
+NS042-001377,55,Two year,DSL,37.56,1958.04,Bank transfer,2,0,2,25,0,0
+NS042-000794,10,Month-to-month,DSL,36.09,357.32,Credit card,1,0,5,6,0,0
+NS042-000968,1,One year,DSL,56.36,57.43,Credit card,1,0,5,28,0,0
+NS042-007312,37,Month-to-month,DSL,41.16,1508.48,Bank transfer,1,0,5,24,0,0
+NS042-000194,34,Month-to-month,DSL,55.16,1693.62,Bank transfer,0,1,5,21,0,0
+NS042-006269,30,Month-to-month,Fiber optic,91.83,2614.72,Electronic check,1,0,4,10,0,0
+NS042-006375,36,Month-to-month,Fiber optic,91.27,3015.92,Mailed check,1,0,1,12,0,0
+NS042-002927,23,One year,DSL,62.52,1347.09,Bank transfer,4,0,3,11,1,0
+NS042-001185,1,Two year,Fiber optic,66.43,67.03,Bank transfer,1,0,1,18,0,0
+NS042-006665,33,One year,Fiber optic,87.59,,Bank transfer,0,0,4,23,1,1
+NS042-001052,20,Month-to-month,DSL,62.41,1176.21,Mailed check,1,0,3,3,0,0
+NS042-004159,19,Month-to-month,DSL,64.64,1274.14,Bank transfer,4,0,4,4,0,0
+NS042-003868,48,One year,DSL,50.13,2446.65,Bank transfer,1,0,2,2,0,0
+NS042-000766,15,Month-to-month,Fiber optic,103.47,1525.82,Credit card,1,0,4,22,0,0
+NS042-005821,7,Two year,Fiber optic,95.02,632.92,Electronic check,5,0,2,2,1,1
+NS042-004038,72,Month-to-month,None,37.62,2561.74,Credit card,0,0,4,20,0,0
+NS042-000109,26,Two year,DSL,51.28,1384.25,,2,0,5,57,1,0
+NS042-003244,16,Month-to-month,None,26.78,401.57,Electronic check,2,0,2,26,0,0
+NS042-000449,52,One year,DSL,62.41,2954.67,Electronic check,1,1,5,3,0,0
+NS042-001122,63,Two year,Fiber optic,73.38,4755.71,Electronic check,2,0,3,14,1,1
+NS042-002992,10,Month-to-month,Fiber optic,94.07,966.53,Bank transfer,2,0,2,7,1,1
+NS042-000095,19,One year,DSL,42.64,736.46,Electronic check,0,0,1,7,0,0
+NS042-005877,18,Month-to-month,DSL,71.46,1211.21,Mailed check,0,1,5,13,0,0
+NS042-000294,51,Two year,None,29.8,1495.68,Electronic check,0,0,4,1,0,0
+NS042-003796,69,One year,Fiber optic,81.0,5033.73,Bank transfer,2,1,3,35,0,0
+NS042-003802,32,Month-to-month,DSL,52.44,1702.72,Mailed check,3,0,2,3,0,0
+NS042-002527,25,Two year,Fiber optic,113.97,2960.65,Mailed check,2,1,5,46,0,0
+NS042-000053,13,One year,None,18.0,233.96,Electronic check,2,0,3,3,0,0
+NS042-007490,11,Two year,Fiber optic,80.42,823.06,Credit card,0,0,5,5,0,0
+NS042-002533,40,Month-to-month,Fiber optic,78.44,2874.83,Bank transfer,1,0,5,12,0,0
+NS042-003164,24,One year,None,33.06,774.38,Credit card,0,0,4,4,0,0
+NS042-007132,14,Month-to-month,Fiber optic,59.5,,Mailed check,0,1,2,6,0,0
+NS042-006047,6,Month-to-month,None,18.0,98.8,Mailed check,3,0,3,1,1,1
+NS042-007628,33,Month-to-month,Fiber optic,84.9,2718.18,Electronic check,1,1,1,0,0,0
+NS042-000262,22,Month-to-month,None,24.23,482.11,Bank transfer,2,0,2,14,1,1
+NS042-007532,34,Month-to-month,DSL,60.19,1983.17,Electronic check,0,0,3,3,0,0
+NS042-006000,57,Month-to-month,DSL,55.24,2839.24,Electronic check,0,0,1,1,0,0
+NS042-001388,34,Two year,Fiber optic,75.65,2581.96,Electronic check,1,0,4,6,0,0
+NS042-000981,4,Two year,Fiber optic,108.68,430.77,Bank transfer,2,0,4,10,0,0
+NS042-006873,14,Month-to-month,Fiber optic,86.07,1138.36,Electronic check,3,1,3,25,0,1
+NS042-007508,16,One year,Fiber optic,82.14,1221.68,Mailed check,2,0,1,6,0,0
+NS042-004254,46,Two year,Fiber optic,96.31,4620.47,Bank transfer,2,0,4,2,0,0
+NS042-004620,64,Month-to-month,Fiber optic,67.77,4526.38,Electronic check,2,0,1,15,1,1
+NS042-002448,23,One year,None,43.53,933.29,Bank transfer,2,0,2,1,0,0
+NS042-001759,72,Two year,Fiber optic,88.45,6580.79,Mailed check,3,1,3,18,0,0
+NS042-000090,72,Month-to-month,Fiber optic,87.27,6286.26,Electronic check,1,1,3,3,1,1
+NS042-001704,34,Month-to-month,DSL,99.63,3083.49,Credit card,2,1,4,5,0,0
+NS042-006589,29,Month-to-month,Fiber optic,77.97,2262.6,Electronic check,4,0,5,3,0,0
+NS042-006709,17,Month-to-month,Fiber optic,81.73,1287.51,Electronic check,1,0,3,2,1,1
+NS042-004911,30,Month-to-month,None,18.86,533.36,Credit card,2,0,3,7,0,0
+NS042-002858,72,One year,Fiber optic,70.35,4764.84,Electronic check,4,0,1,45,0,0
+NS042-004876,17,Month-to-month,None,27.97,,Bank transfer,2,0,5,10,1,1
+NS042-006041,29,Month-to-month,None,18.0,528.34,Electronic check,0,0,2,14,0,0
+NS042-007123,72,Two year,DSL,46.36,3484.65,Credit card,4,0,3,7,0,0
+NS042-000335,27,One year,DSL,70.37,1948.98,Mailed check,0,0,5,5,0,0
+NS042-001736,33,Two year,Fiber optic,70.01,2414.64,Electronic check,3,0,5,10,0,0
+NS042-006338,9,Month-to-month,Fiber optic,94.39,863.47,Mailed check,1,0,2,2,1,1
+NS042-003091,40,Two year,DSL,38.61,1501.1,Credit card,1,0,5,7,0,0
+NS042-004971,15,Month-to-month,Fiber optic,82.99,1269.59,Credit card,0,0,2,4,0,0
+NS042-003955,4,One year,Fiber optic,94.61,373.61,Electronic check,1,0,3,2,0,1
+NS042-001422,17,Month-to-month,Fiber optic,81.19,1278.55,Credit card,0,0,4,16,0,0
+NS042-006085,59,Two year,Fiber optic,111.81,6062.66,Electronic check,1,0,5,74,0,0
+NS042-000452,59,One year,DSL,69.05,4031.89,Bank transfer,1,0,4,36,0,0
+NS042-002552,24,One year,Fiber optic,85.34,2063.35,Credit card,2,0,5,6,1,1
+NS042-005495,10,Month-to-month,DSL,39.23,401.36,Electronic check,2,0,1,14,1,1
+NS042-001688,72,One year,None,33.28,2442.43,Electronic check,1,0,5,13,0,0
+NS042-000322,40,Month-to-month,Fiber optic,66.78,2678.79,Credit card,6,0,2,10,0,0
+NS042-005225,40,Month-to-month,Fiber optic,95.76,,Bank transfer,1,0,5,4,0,0
+NS042-006017,72,Two year,Fiber optic,89.28,6442.61,,2,0,4,2,0,0
+NS042-000788,37,One year,Fiber optic,88.35,3369.21,Credit card,1,1,2,7,0,0
+NS042-005327,11,Two year,Fiber optic,96.69,1095.14,Credit card,0,0,4,1,0,0
+NS042-001525,19,Month-to-month,DSL,37.64,684.13,Electronic check,1,1,2,16,0,0
+NS042-003250,15,Two year,None,18.0,257.16,Bank transfer,2,0,5,2,0,0
+NS042-003385,72,One year,DSL,45.26,3080.62,Mailed check,1,0,4,33,0,0
+NS042-003463,14,Month-to-month,DSL,67.15,951.28,Electronic check,0,1,3,2,1,1
+NS042-007989,7,Two year,Fiber optic,69.98,476.96,Credit card,1,0,2,10,0,0
+NS042-005274,33,Month-to-month,DSL,63.35,2074.83,Electronic check,2,0,5,10,0,0
+NS042-004725,17,Month-to-month,DSL,67.76,1207.95,Credit card,0,0,3,4,0,0
+NS042-006501,17,Month-to-month,Fiber optic,92.34,1489.95,Electronic check,2,0,2,17,0,1
+NS042-006887,28,Month-to-month,DSL,36.87,1047.83,Mailed check,1,0,3,7,0,0
+NS042-001585,11,Two year,DSL,50.03,555.77,Mailed check,0,0,3,13,0,0
+NS042-005962,36,Month-to-month,DSL,46.65,1712.15,Electronic check,0,1,4,26,1,1
+NS042-003003,31,One year,DSL,55.95,1749.22,Electronic check,1,0,1,0,0,0
+NS042-002639,59,Month-to-month,Fiber optic,70.77,4065.93,Credit card,1,0,1,5,0,0
+NS042-005919,50,Month-to-month,Fiber optic,74.76,3823.82,Credit card,0,0,3,1,0,0
+NS042-005599,43,Month-to-month,DSL,43.72,1860.57,Electronic check,0,0,4,9,0,0
+NS042-001990,17,Month-to-month,DSL,54.33,848.74,Mailed check,0,0,3,5,0,0
+NS042-000753,16,Month-to-month,Fiber optic,81.19,1349.85,Mailed check,5,0,1,1,0,0
+NS042-003549,15,Two year,None,29.52,414.39,Credit card,2,0,5,0,0,0
+NS042-007114,32,Two year,DSL,51.59,1616.09,Electronic check,3,0,1,33,1,0
+NS042-002884,65,Month-to-month,Fiber optic,88.62,5789.82,,0,0,3,11,0,0
+NS042-000314,10,Month-to-month,None,26.71,254.43,Mailed check,2,0,3,12,0,0
+NS042-006794,43,One year,Fiber optic,67.56,2741.55,Credit card,3,1,3,9,1,1
+NS042-005863,17,One year,DSL,28.7,476.1,Credit card,1,0,3,14,0,0
+NS042-003866,24,One year,DSL,64.72,1497.9,Bank transfer,0,0,2,14,0,0
+NS042-006812,19,Month-to-month,Fiber optic,75.29,1413.2,Electronic check,0,0,1,5,0,0
+NS042-006771,29,One year,Fiber optic,82.92,2292.69,Electronic check,1,0,4,17,0,0
+NS042-007151,17,One year,DSL,66.6,1149.14,Electronic check,1,0,4,4,0,0
+NS042-005956,5,Month-to-month,None,18.0,86.61,Mailed check,0,0,3,2,0,0
+NS042-001194,23,Two year,DSL,43.57,1045.96,Credit card,2,0,1,5,0,0
+NS042-001714,51,Month-to-month,Fiber optic,76.37,4056.0,Bank transfer,2,0,5,1,0,0
+NS042-007255,25,Month-to-month,Fiber optic,85.39,2015.08,Credit card,0,0,1,2,0,0
+NS042-003631,39,Two year,Fiber optic,81.55,3269.69,Electronic check,0,0,2,10,0,0
+NS042-000423,27,Month-to-month,None,55.85,1529.05,Electronic check,1,0,5,3,1,1
+NS042-002655,10,Two year,None,18.0,166.66,Electronic check,0,0,3,6,0,0
+NS042-000465,7,One year,DSL,78.34,534.48,Bank transfer,0,0,3,7,1,1
+NS042-006123,8,Month-to-month,DSL,52.55,409.48,,2,0,3,3,1,1
+NS042-006546,27,Month-to-month,None,22.26,614.77,Electronic check,1,0,4,24,0,0
+NS042-000156,56,Month-to-month,Fiber optic,87.27,4786.5,Credit card,3,0,3,4,0,0
+NS042-006117,6,Month-to-month,DSL,50.12,307.13,Electronic check,2,0,5,15,1,1
+NS042-006306,40,One year,DSL,81.02,2946.96,Mailed check,3,1,2,13,0,0
+NS042-003421,24,Month-to-month,Fiber optic,102.44,2430.14,Bank transfer,0,0,2,1,1,1
+NS042-001806,7,Month-to-month,Fiber optic,90.99,604.95,Electronic check,2,0,3,13,1,1
+NS042-007688,38,Month-to-month,Fiber optic,82.36,3144.56,Electronic check,1,0,2,7,0,0
+NS042-000072,17,Two year,None,28.96,470.03,Bank transfer,1,0,5,2,0,0
+NS042-005120,58,One year,Fiber optic,44.49,2341.58,,1,0,5,6,0,0
+NS042-000667,20,Two year,Fiber optic,71.79,1472.83,Credit card,2,0,1,4,0,0
+NS042-002231,44,One year,None,18.0,787.6,Bank transfer,3,1,2,2,0,0
+NS042-006706,41,Month-to-month,DSL,72.92,2835.4,Electronic check,0,0,2,35,0,0
+NS042-000588,16,Month-to-month,None,25.06,381.68,Electronic check,2,0,4,3,1,1
+NS042-005999,10,Two year,Fiber optic,83.53,820.51,Bank transfer,2,0,1,16,1,1
+NS042-004466,43,Month-to-month,DSL,59.05,2286.91,Electronic check,0,0,5,10,0,0
+NS042-007692,34,Month-to-month,DSL,58.87,2019.92,Electronic check,1,0,5,5,0,0
+NS042-003826,34,Month-to-month,None,43.55,1498.16,Bank transfer,2,0,5,15,0,0
+NS042-002211,30,Month-to-month,DSL,59.75,,Credit card,2,0,4,6,0,0
+NS042-001921,18,Month-to-month,None,30.14,561.66,Bank transfer,0,0,2,3,0,0
+NS042-000736,48,Month-to-month,Fiber optic,85.19,3753.7,Credit card,2,1,2,8,1,1
+NS042-002183,24,Month-to-month,Fiber optic,66.97,1587.38,Credit card,0,0,4,19,0,0
+NS042-004436,71,Two year,DSL,71.13,5126.79,Mailed check,0,0,1,3,0,0
+NS042-004714,32,One year,None,18.0,519.92,Mailed check,2,0,1,5,0,0
+NS042-003954,21,Month-to-month,DSL,46.81,959.78,Electronic check,0,0,5,5,0,0
+NS042-004506,16,Month-to-month,Fiber optic,100.23,1612.94,Electronic check,2,0,4,12,1,1
+NS042-000210,20,One year,Fiber optic,81.74,1599.86,Mailed check,2,0,5,6,0,0
+NS042-002288,13,Month-to-month,DSL,55.93,699.14,Credit card,2,1,4,20,0,0
+NS042-000987,44,Month-to-month,Fiber optic,73.89,3357.26,Electronic check,3,0,4,14,1,1
+NS042-002014,26,Month-to-month,None,22.17,557.86,Mailed check,4,0,2,27,1,1
+NS042-004359,10,One year,Fiber optic,73.45,750.24,Mailed check,1,0,1,12,0,1
+NS042-006888,62,One year,Fiber optic,82.14,4706.54,Electronic check,1,0,5,8,0,0
+NS042-006337,4,Month-to-month,DSL,46.42,174.47,Mailed check,2,1,5,22,1,1
+NS042-006555,31,Month-to-month,DSL,51.79,1445.39,Bank transfer,3,1,2,32,1,1
+NS042-003305,72,Month-to-month,Fiber optic,83.16,5518.06,Credit card,0,0,3,9,0,0
+NS042-001215,6,Month-to-month,DSL,53.75,,Credit card,2,1,4,15,1,1
+NS042-005301,4,One year,Fiber optic,87.11,320.88,Credit card,1,0,5,17,0,0
+NS042-002280,11,Month-to-month,Fiber optic,73.27,760.91,Electronic check,3,0,4,12,1,1
+NS042-002781,2,Month-to-month,DSL,53.78,99.35,Electronic check,1,0,1,9,0,0
+NS042-002733,72,Month-to-month,Fiber optic,84.7,5597.72,Credit card,0,1,3,8,0,0
+NS042-002480,16,Month-to-month,Fiber optic,92.02,1364.9,Bank transfer,1,0,2,2,0,0
+NS042-002605,62,Month-to-month,Fiber optic,93.14,5530.74,Mailed check,2,0,4,7,0,0
+NS042-007317,47,Two year,DSL,57.49,2586.81,Electronic check,2,0,2,12,0,0
+NS042-006418,1,Two year,None,34.48,33.97,Mailed check,2,0,1,28,0,0
+NS042-003129,31,Two year,DSL,61.12,1814.9,Bank transfer,1,0,5,2,0,0
+NS042-003063,66,Two year,Fiber optic,87.51,5518.2,Credit card,3,0,4,2,1,0
+NS042-003103,15,One year,DSL,56.73,814.17,Electronic check,4,0,3,7,1,1
+NS042-002066,37,Month-to-month,DSL,52.62,1767.97,Mailed check,0,0,5,6,0,0
+NS042-002707,44,Month-to-month,Fiber optic,83.25,3516.63,Electronic check,0,0,1,7,0,0
+NS042-006738,72,One year,None,30.31,2064.19,Mailed check,2,0,4,21,0,0
+NS042-002200,16,Month-to-month,None,21.02,321.06,,3,0,1,31,1,1
+NS042-006907,26,Two year,Fiber optic,90.44,2337.84,Mailed check,2,0,4,10,0,0
+NS042-005916,30,One year,DSL,56.61,1744.09,Electronic check,0,0,4,5,0,0
+NS042-001600,7,Two year,DSL,55.47,385.37,Bank transfer,3,0,1,0,0,0
+NS042-006612,17,Month-to-month,Fiber optic,90.56,1494.22,Bank transfer,1,0,1,10,1,1
+NS042-002459,20,Month-to-month,Fiber optic,98.28,1826.78,,1,0,3,5,1,0
+NS042-004736,13,One year,None,18.0,211.64,Electronic check,1,0,4,2,1,0
+NS042-007654,48,Month-to-month,DSL,87.53,4406.27,,2,1,2,26,0,0
+NS042-006120,72,Month-to-month,DSL,54.84,3768.43,Electronic check,1,0,4,9,0,0
+NS042-006591,20,One year,Fiber optic,82.63,1575.0,Electronic check,1,1,5,21,0,0
+NS042-004282,49,One year,Fiber optic,87.54,4383.05,Electronic check,2,0,5,2,1,0
+NS042-000962,69,Month-to-month,Fiber optic,90.9,,Mailed check,2,0,3,25,1,1
+NS042-000276,23,Month-to-month,None,32.34,714.35,,1,0,2,11,0,0
+NS042-000442,53,One year,Fiber optic,76.35,3821.95,Bank transfer,0,0,5,15,0,0
+NS042-000500,16,One year,DSL,60.7,996.09,Credit card,3,0,5,10,0,0
+NS042-001838,72,One year,DSL,60.78,4125.13,Mailed check,1,0,5,5,0,0
+NS042-003583,27,One year,DSL,47.55,1313.17,Electronic check,1,0,4,4,0,0
+NS042-003147,39,One year,Fiber optic,84.38,3391.02,Bank transfer,2,0,5,8,0,0
+NS042-006614,28,Two year,None,36.3,1020.54,Credit card,1,0,4,9,0,0
+NS042-007511,8,Month-to-month,DSL,40.83,328.52,Credit card,0,0,1,13,0,0
+NS042-001285,56,Two year,DSL,47.19,2612.27,Mailed check,2,0,2,2,0,0
+NS042-001372,15,Month-to-month,Fiber optic,100.88,1549.12,Electronic check,2,0,5,12,0,1
+NS042-002086,6,Month-to-month,DSL,64.77,366.49,Electronic check,2,0,3,15,1,1
+NS042-003498,23,Month-to-month,Fiber optic,76.64,1706.45,Bank transfer,1,0,3,11,0,0
+NS042-002965,46,Month-to-month,None,53.52,2287.01,Credit card,0,0,4,6,0,0
+NS042-000027,9,Month-to-month,DSL,54.45,464.2,Electronic check,3,0,3,5,1,1
+NS042-004567,20,Month-to-month,Fiber optic,82.13,1661.84,Electronic check,1,0,5,1,0,0
+NS042-000080,19,One year,Fiber optic,77.87,1383.3,Credit card,2,0,2,36,1,1
+NS042-002900,13,Month-to-month,DSL,45.28,570.56,Credit card,4,0,1,11,1,1
+NS042-002489,31,One year,Fiber optic,68.08,2143.83,Credit card,0,1,3,24,0,0
+NS042-003269,26,Month-to-month,None,33.88,868.04,Mailed check,0,0,4,7,0,0
+NS042-003986,22,Month-to-month,Fiber optic,75.41,1640.45,Credit card,3,1,5,21,1,1
+NS042-006110,12,Month-to-month,None,18.0,225.89,Credit card,0,0,3,8,0,0
+NS042-003255,6,Two year,Fiber optic,74.63,450.51,Electronic check,2,1,5,5,0,0
+NS042-007696,30,Month-to-month,None,18.0,552.09,Electronic check,1,1,4,27,0,0
+NS042-002705,28,Month-to-month,None,28.3,738.35,Mailed check,1,0,3,1,0,0
+NS042-004698,52,Month-to-month,None,21.42,1007.34,Bank transfer,0,0,1,42,0,0
+NS042-007585,45,Month-to-month,DSL,77.94,3309.28,Mailed check,0,0,3,5,0,0
+NS042-005356,50,One year,Fiber optic,92.33,4557.69,Credit card,1,0,3,29,1,1
+NS042-006406,26,Two year,None,18.0,434.41,Bank transfer,0,0,1,1,0,0
+NS042-002598,37,Two year,Fiber optic,109.22,3857.8,Mailed check,1,0,4,0,1,1
+NS042-006289,23,Two year,DSL,49.24,1169.75,Bank transfer,1,0,3,0,0,0
+NS042-002203,58,Month-to-month,Fiber optic,90.29,5442.7,Credit card,0,0,5,4,1,0
+NS042-005206,30,Month-to-month,DSL,61.75,1923.1,Credit card,1,0,3,32,0,0
+NS042-005623,17,One year,None,37.36,666.77,Electronic check,2,0,5,8,0,0
+NS042-003879,21,Month-to-month,None,19.74,379.98,Electronic check,4,0,5,6,0,0
+NS042-007812,24,One year,Fiber optic,85.15,1948.37,Electronic check,4,0,1,15,0,0
+NS042-006974,22,One year,Fiber optic,73.74,1562.21,,0,1,2,9,1,1
+NS042-002996,62,One year,DSL,35.29,2296.38,Mailed check,1,0,1,0,0,0
+NS042-007119,31,One year,None,18.0,542.01,Credit card,3,0,4,6,0,0
+NS042-004090,39,Month-to-month,Fiber optic,73.93,2850.07,Mailed check,1,0,5,16,1,1
+NS042-003185,43,Month-to-month,None,18.39,730.78,Bank transfer,0,0,4,5,0,0
+NS042-005533,18,Month-to-month,DSL,59.83,1048.19,Electronic check,0,0,4,14,0,0
+NS042-004173,67,Month-to-month,DSL,51.31,3343.01,Electronic check,2,0,1,16,0,0
+NS042-001335,15,Two year,DSL,63.43,957.95,Credit card,0,0,2,6,0,0
+NS042-006520,18,Two year,None,18.0,305.51,Bank transfer,3,0,4,28,0,0
+NS042-004763,22,Month-to-month,DSL,57.91,1335.18,Mailed check,0,1,3,13,0,0
+NS042-003299,9,Month-to-month,None,36.06,331.2,Bank transfer,3,1,3,6,1,1
+NS042-007421,18,Month-to-month,Fiber optic,80.77,1385.27,Mailed check,1,1,2,5,1,1
+NS042-003775,14,Month-to-month,None,38.36,504.28,Mailed check,1,0,3,5,0,0
+NS042-003787,30,Month-to-month,DSL,61.0,1878.04,,3,0,1,6,0,0
+NS042-003141,17,Month-to-month,Fiber optic,82.75,1268.42,Mailed check,1,0,4,3,1,1
+NS042-007626,19,Two year,DSL,55.45,1069.75,Credit card,1,1,3,10,0,0
+NS042-006508,41,One year,Fiber optic,89.25,3390.81,Electronic check,1,0,1,5,0,0
+NS042-002101,65,Month-to-month,Fiber optic,73.56,4604.57,Electronic check,1,0,2,2,0,0
+NS042-004367,8,One year,None,25.61,199.04,Electronic check,2,0,2,3,0,0
+NS042-003135,14,One year,DSL,60.27,773.54,Mailed check,1,1,1,6,0,0
+NS042-003873,13,Month-to-month,Fiber optic,100.64,1208.62,Credit card,2,0,3,3,1,1
+NS042-002148,16,One year,DSL,80.14,1232.23,Credit card,3,0,2,5,1,1
+NS042-005231,35,Two year,None,40.78,1323.32,Electronic check,0,0,1,4,1,0
+NS042-003902,36,One year,Fiber optic,93.31,3160.5,Bank transfer,0,1,5,18,0,0
+NS042-005747,20,Two year,Fiber optic,77.79,1554.19,Mailed check,0,0,3,7,0,0
+NS042-007842,3,Month-to-month,Fiber optic,73.85,220.89,Credit card,0,0,5,8,0,0
+NS042-002955,58,Month-to-month,Fiber optic,83.68,5015.61,Electronic check,1,0,5,15,0,0
+NS042-006942,44,Month-to-month,Fiber optic,96.58,4284.6,Mailed check,1,0,5,4,0,0
+NS042-000263,62,Month-to-month,Fiber optic,74.44,4418.81,Bank transfer,1,0,2,14,0,0
+NS042-002776,14,One year,Fiber optic,69.15,985.87,Mailed check,0,0,2,14,1,1
+NS042-005450,9,Month-to-month,Fiber optic,101.69,952.91,Electronic check,3,0,1,1,1,1
+NS042-003568,22,Two year,Fiber optic,97.78,2169.52,Electronic check,1,1,4,15,0,0
+NS042-007904,18,Two year,None,29.13,532.55,Bank transfer,0,0,5,7,0,1
+NS042-005138,9,Month-to-month,None,23.0,209.57,Electronic check,1,0,3,0,1,0
+NS042-007157,14,Two year,None,23.12,319.78,Bank transfer,3,0,4,9,0,0
+NS042-004384,15,Two year,None,36.47,492.61,Credit card,0,0,1,7,0,0
+NS042-002013,46,Month-to-month,Fiber optic,83.77,3946.65,Mailed check,3,1,5,2,1,1
+NS042-002882,22,Month-to-month,None,18.0,404.43,Credit card,0,0,4,0,1,1
+NS042-005082,72,Month-to-month,None,24.86,1655.6,Electronic check,2,0,2,6,0,0
+NS042-002536,13,One year,None,27.67,366.94,Mailed check,2,0,1,12,0,0
+NS042-002555,51,One year,DSL,77.67,3966.4,Bank transfer,0,0,5,3,0,0
+NS042-003800,6,Month-to-month,Fiber optic,83.77,462.8,Electronic check,2,0,1,3,1,1
+NS042-002950,72,Month-to-month,Fiber optic,85.19,5547.77,Bank transfer,2,1,1,0,0,0
+NS042-004301,35,One year,DSL,67.14,,Electronic check,0,0,5,3,0,0
+NS042-004284,32,Two year,DSL,56.65,1634.63,Electronic check,3,0,3,14,0,0
+NS042-002868,15,Two year,None,38.13,519.99,Bank transfer,1,0,3,2,0,0
+NS042-006514,4,Month-to-month,DSL,64.17,261.55,Bank transfer,1,0,3,20,1,1
+NS042-004571,34,Two year,DSL,67.42,2362.26,Credit card,3,0,1,2,0,0
+NS042-003158,29,Two year,Fiber optic,107.48,3074.16,Electronic check,0,0,5,2,0,0
+NS042-004778,27,Month-to-month,None,27.83,736.17,Bank transfer,2,0,5,9,0,0
+NS042-005198,38,One year,Fiber optic,72.03,2597.8,Credit card,1,0,2,43,0,0
+NS042-001923,19,Month-to-month,Fiber optic,87.6,1717.07,Mailed check,2,0,3,0,0,0
+NS042-005202,7,Month-to-month,Fiber optic,86.44,569.28,Bank transfer,1,0,4,16,0,0
+NS042-007422,59,Month-to-month,Fiber optic,96.58,5720.57,Electronic check,3,0,1,4,1,1
+NS042-000367,16,One year,DSL,66.43,1053.68,Bank transfer,0,0,3,0,0,0
+NS042-001003,19,Month-to-month,DSL,68.32,1340.69,Credit card,1,0,3,16,0,0
+NS042-001346,70,Month-to-month,DSL,62.1,4348.22,Mailed check,4,0,3,25,0,0
+NS042-007002,37,One year,None,38.25,,,1,0,2,5,0,0
+NS042-003891,15,One year,Fiber optic,57.11,773.85,Electronic check,3,0,3,10,0,0
+NS042-000707,23,One year,Fiber optic,70.75,1663.97,Electronic check,3,1,3,5,0,1
+NS042-006232,33,Two year,Fiber optic,72.41,2259.43,Bank transfer,1,1,4,17,0,0
+NS042-002310,72,Two year,Fiber optic,102.49,7323.94,Credit card,2,1,4,5,0,0
+NS042-001610,40,Month-to-month,DSL,36.28,1346.27,Mailed check,3,0,5,13,1,1
+NS042-002909,23,One year,DSL,47.84,1141.75,Credit card,1,0,4,0,0,0
+NS042-003198,32,Month-to-month,DSL,24.74,770.59,Credit card,1,0,1,4,1,1
+NS042-007082,29,One year,Fiber optic,90.98,2743.4,Mailed check,1,0,3,6,0,0
+NS042-001050,28,One year,DSL,29.13,839.04,Electronic check,0,1,3,6,0,0
+NS042-005980,5,Month-to-month,Fiber optic,80.09,378.93,Bank transfer,1,0,1,34,0,0
+NS042-005360,11,One year,DSL,53.02,594.35,Bank transfer,1,0,1,12,0,0
+NS042-005876,20,One year,DSL,55.57,1043.82,Electronic check,3,0,4,13,0,0
+NS042-003878,72,Month-to-month,Fiber optic,105.39,7530.75,Bank transfer,1,0,4,12,0,0
+NS042-006273,54,Month-to-month,Fiber optic,74.27,4051.57,Bank transfer,1,0,1,23,0,0
+NS042-005574,10,Month-to-month,Fiber optic,104.9,1006.8,Credit card,0,0,2,7,0,0
+NS042-007307,25,One year,DSL,36.39,900.54,Bank transfer,0,1,5,3,0,0
+NS042-005986,23,Month-to-month,Fiber optic,45.72,948.73,Bank transfer,1,0,5,4,1,1
+NS042-001693,7,One year,Fiber optic,71.85,458.68,Bank transfer,1,0,4,9,1,1
+NS042-007286,60,One year,Fiber optic,83.57,5184.02,Electronic check,1,0,1,8,0,0
+NS042-006721,17,Month-to-month,DSL,54.71,946.54,Credit card,1,0,3,17,0,0
+NS042-000609,6,Month-to-month,DSL,53.94,296.03,Electronic check,2,0,2,2,1,1
+NS042-006145,58,One year,Fiber optic,84.38,5132.06,Electronic check,0,0,2,14,0,0
+NS042-001442,10,Month-to-month,Fiber optic,64.73,664.26,,4,0,1,7,1,1
+NS042-003373,40,Month-to-month,DSL,50.6,2088.99,Bank transfer,1,0,4,8,0,0
+NS042-005764,6,Month-to-month,None,18.0,106.0,Bank transfer,2,0,1,2,1,0
+NS042-006303,68,Month-to-month,None,18.0,1171.47,Credit card,2,0,2,18,0,0
+NS042-004442,49,Two year,Fiber optic,113.73,5623.21,Credit card,1,0,5,2,0,0
+NS042-003031,72,Month-to-month,Fiber optic,79.96,5462.64,,1,0,5,5,0,0
+NS042-002273,13,Two year,Fiber optic,82.7,1080.0,Bank transfer,4,1,4,2,0,0
+NS042-004530,23,One year,Fiber optic,81.78,1919.25,Credit card,1,0,4,1,0,0
+NS042-005340,18,Month-to-month,DSL,70.51,1320.17,Bank transfer,1,0,4,10,0,0
+NS042-005073,12,Month-to-month,Fiber optic,93.44,1048.31,Credit card,0,0,4,2,1,1
+NS042-007291,13,Month-to-month,DSL,62.67,753.4,Mailed check,1,0,4,17,0,0
+NS042-007021,20,Two year,None,47.66,887.0,Credit card,1,0,2,34,0,0
+NS042-004162,13,Two year,None,29.55,,Mailed check,0,0,4,25,0,0
+NS042-006563,14,Two year,None,18.91,277.85,Electronic check,3,0,2,8,0,0
+NS042-001477,25,Two year,Fiber optic,97.98,2322.0,Mailed check,1,0,1,15,0,0
+NS042-004348,29,Month-to-month,Fiber optic,72.35,1906.93,Bank transfer,2,0,3,16,0,0
+NS042-003214,37,Month-to-month,Fiber optic,72.96,2528.78,Mailed check,1,1,3,5,0,0
+NS042-001311,33,Two year,Fiber optic,73.28,2365.63,Mailed check,1,1,3,1,0,0
+NS042-002005,41,Two year,DSL,47.9,1936.25,Bank transfer,1,0,2,6,0,0
+NS042-006600,36,Month-to-month,Fiber optic,105.12,3717.94,Mailed check,1,0,4,15,1,1
+NS042-007292,12,Two year,Fiber optic,86.53,1053.14,Mailed check,0,0,1,26,0,0
+NS042-006235,67,Month-to-month,DSL,53.24,3388.46,Electronic check,1,0,5,7,0,0
+NS042-001741,21,Month-to-month,DSL,56.12,1064.41,,0,0,2,3,0,0
+NS042-002123,13,Month-to-month,DSL,58.22,703.53,Credit card,1,1,5,14,1,1
+NS042-007010,57,Month-to-month,Fiber optic,92.66,4845.23,Credit card,1,0,5,1,1,1
+NS042-007967,17,Two year,DSL,44.76,737.87,Electronic check,0,1,1,30,0,0
+NS042-007287,8,Month-to-month,Fiber optic,75.33,607.58,Mailed check,0,0,1,11,0,0
+NS042-000099,4,Two year,Fiber optic,84.37,329.93,Credit card,3,0,4,5,0,0
+NS042-005937,46,Month-to-month,DSL,61.33,2633.9,Mailed check,1,0,1,7,0,0
+NS042-001637,11,Two year,DSL,53.24,605.91,Electronic check,1,0,5,15,0,0
+NS042-004458,2,Month-to-month,DSL,50.26,96.23,Electronic check,1,0,3,21,1,1
+NS042-000583,2,Month-to-month,DSL,51.95,98.46,Mailed check,1,0,1,1,0,0
+NS042-006006,62,One year,Fiber optic,97.16,6036.89,Credit card,0,0,1,19,1,1
+NS042-005103,41,One year,None,36.08,1488.85,Bank transfer,0,0,4,25,0,0
+NS042-000693,19,Month-to-month,None,29.15,506.49,Electronic check,0,1,2,2,1,1
+NS042-002911,47,Month-to-month,DSL,28.11,1296.58,Bank transfer,0,0,3,1,0,0
+NS042-002667,22,Month-to-month,Fiber optic,77.63,1557.97,Electronic check,6,0,5,1,0,0
+NS042-004023,15,Two year,Fiber optic,72.59,1132.86,Bank transfer,1,0,4,3,0,0
+NS042-003754,17,Month-to-month,None,26.59,413.08,Credit card,1,0,2,0,0,0
+NS042-007740,28,Month-to-month,None,31.87,930.16,Electronic check,0,0,3,14,0,0
+NS042-007370,19,Month-to-month,DSL,63.77,1099.38,Electronic check,3,0,4,47,1,1
+NS042-005811,13,Month-to-month,Fiber optic,93.64,1184.2,Mailed check,3,0,1,7,0,1
+NS042-000560,57,Month-to-month,DSL,40.63,2220.68,Electronic check,2,0,2,5,1,1
+NS042-001516,1,Month-to-month,Fiber optic,86.65,81.38,Electronic check,4,0,5,9,0,1
+NS042-007089,28,Month-to-month,None,19.01,495.6,Bank transfer,3,0,4,7,0,0
+NS042-005108,33,Month-to-month,Fiber optic,90.93,2892.12,Electronic check,5,0,2,6,1,1
+NS042-000530,9,One year,DSL,45.07,367.08,Credit card,1,0,4,0,1,1
+NS042-004574,55,Two year,None,33.76,1948.99,Electronic check,3,0,5,20,1,0
+NS042-001472,20,Month-to-month,Fiber optic,103.87,2156.29,Mailed check,1,0,5,7,1,1
+NS042-000566,51,One year,DSL,39.51,1905.96,Credit card,1,0,4,18,0,0
+NS042-005600,16,Month-to-month,DSL,46.77,775.15,Bank transfer,2,0,5,23,0,0
+NS042-003530,30,Month-to-month,DSL,48.71,1321.24,Bank transfer,1,0,1,8,0,0
+NS042-007776,72,Month-to-month,DSL,33.71,,Bank transfer,2,1,4,9,0,0
+NS042-005362,9,Month-to-month,None,36.0,300.17,Mailed check,1,1,4,29,1,1
+NS042-003831,24,One year,Fiber optic,64.44,1397.64,Electronic check,0,0,2,2,0,0
+NS042-004043,49,Two year,Fiber optic,98.2,4784.22,Mailed check,2,0,5,34,0,0
+NS042-003218,22,Month-to-month,None,31.97,737.43,Bank transfer,1,0,1,0,0,0
+NS042-004174,65,One year,Fiber optic,98.94,6268.61,Bank transfer,3,0,1,10,0,0
+NS042-000856,14,One year,DSL,71.48,923.51,Credit card,0,0,1,8,0,0
+NS042-005151,7,Month-to-month,Fiber optic,58.67,393.11,Credit card,0,0,5,5,0,0
+NS042-002017,36,Month-to-month,None,21.42,806.09,Credit card,2,0,1,4,0,0
+NS042-001100,35,Month-to-month,Fiber optic,90.51,2877.44,Bank transfer,4,0,5,1,0,0
+NS042-006610,24,One year,Fiber optic,74.86,1850.8,Mailed check,1,0,5,11,0,0
+NS042-003981,24,Month-to-month,DSL,43.92,1063.64,Credit card,5,0,2,3,1,1
+NS042-002394,4,One year,Fiber optic,73.69,269.48,Credit card,3,0,4,28,0,0
+NS042-002018,47,One year,Fiber optic,90.41,4416.6,Bank transfer,1,0,1,0,1,0
+NS042-003212,29,One year,DSL,45.79,1252.2,Bank transfer,1,0,3,18,0,0
+NS042-002443,46,Month-to-month,None,18.0,812.28,Bank transfer,0,0,5,7,0,0
+NS042-006234,50,Month-to-month,DSL,45.49,2078.47,Credit card,0,1,3,36,0,0
+NS042-001908,33,Two year,Fiber optic,83.76,2856.69,Credit card,1,0,2,5,0,0
+NS042-004317,6,One year,DSL,54.16,307.34,Electronic check,0,0,5,5,0,0
+NS042-004540,19,Month-to-month,Fiber optic,75.21,1322.99,Bank transfer,1,0,2,3,0,0
+NS042-007136,72,Month-to-month,DSL,45.9,3198.57,Mailed check,1,0,2,30,0,0
+NS042-004181,18,Month-to-month,Fiber optic,103.36,1865.61,Mailed check,1,0,1,26,1,1
+NS042-006323,25,Month-to-month,Fiber optic,75.94,1886.37,Credit card,2,0,2,12,0,0
+NS042-007598,72,Month-to-month,Fiber optic,100.07,7087.19,Mailed check,0,0,5,5,0,0
+NS042-002532,18,One year,Fiber optic,91.61,1583.36,Mailed check,3,0,4,4,0,0
+NS042-000169,49,Two year,None,36.18,1754.47,Electronic check,1,0,1,7,0,0
+NS042-004244,13,One year,DSL,52.81,716.61,Electronic check,1,0,4,14,0,0
+NS042-007637,57,Two year,None,31.03,1853.44,,1,0,5,10,0,0
+NS042-005611,12,One year,Fiber optic,108.44,1212.54,Credit card,1,0,4,11,0,0
+NS042-006941,9,Month-to-month,None,31.14,291.68,Credit card,4,0,5,5,1,1
+NS042-007159,37,Month-to-month,Fiber optic,81.05,3066.08,Mailed check,0,0,2,2,0,0
+NS042-003181,20,Month-to-month,DSL,79.63,1494.7,Bank transfer,4,0,4,34,0,0
+NS042-005133,31,Month-to-month,Fiber optic,74.39,2279.74,Electronic check,1,0,2,4,1,1
+NS042-004918,10,Two year,None,18.0,181.05,Bank transfer,1,0,3,5,0,0
+NS042-000139,25,Month-to-month,Fiber optic,96.01,2347.32,Electronic check,2,0,3,16,0,0
+NS042-002124,7,Month-to-month,DSL,49.9,334.44,,2,1,3,3,1,1
+NS042-004192,30,One year,Fiber optic,101.66,2887.73,Credit card,0,0,5,1,0,0
+NS042-005361,34,Month-to-month,Fiber optic,61.13,2039.54,Credit card,3,0,3,7,0,0
+NS042-000032,23,Month-to-month,None,18.0,387.82,Bank transfer,0,1,1,21,0,0
+NS042-003130,28,Month-to-month,Fiber optic,86.66,2264.07,Credit card,2,0,5,14,1,1
+NS042-005428,21,Two year,DSL,58.71,1111.4,Bank transfer,0,0,5,1,0,0
+NS042-002433,3,Month-to-month,DSL,63.36,185.94,,1,0,4,0,0,0
+NS042-005723,27,Two year,DSL,60.57,1556.01,Mailed check,4,0,3,4,0,0
+NS042-004195,34,Month-to-month,None,21.2,672.47,Credit card,1,0,3,10,0,0
+NS042-007513,29,One year,Fiber optic,79.82,2364.57,Credit card,2,0,3,6,0,0
+NS042-000334,19,Month-to-month,Fiber optic,98.81,1934.74,Credit card,0,0,5,7,0,0
+NS042-004758,48,Month-to-month,Fiber optic,99.26,4795.21,Electronic check,0,0,3,4,1,1
+NS042-004333,36,Month-to-month,DSL,56.16,2027.99,Electronic check,3,0,5,6,0,0
+NS042-006692,12,Two year,DSL,55.12,608.88,Electronic check,1,1,2,0,0,0
+NS042-002398,72,Month-to-month,Fiber optic,86.55,6292.35,Credit card,2,0,5,8,0,0
+NS042-006320,39,Month-to-month,Fiber optic,75.56,2929.51,Electronic check,1,0,4,9,0,1
+NS042-004309,25,One year,DSL,53.21,1243.3,Electronic check,1,0,5,2,0,0
+NS042-005358,15,Month-to-month,None,18.0,245.09,Electronic check,1,1,4,5,0,0
+NS042-000786,23,Two year,None,51.67,1214.39,Mailed check,1,0,3,6,0,0
+NS042-002648,38,One year,None,18.0,669.65,Credit card,1,0,1,4,0,0
+NS042-005263,30,Two year,None,23.67,743.19,Electronic check,1,0,5,4,0,0
+NS042-006807,27,Two year,DSL,61.53,1556.8,Mailed check,3,0,3,5,1,1
+NS042-005597,21,Month-to-month,None,24.02,526.89,Credit card,1,1,5,4,0,0
+NS042-006156,37,Month-to-month,Fiber optic,93.74,3351.02,Electronic check,1,0,3,2,1,1
+NS042-004859,35,Month-to-month,DSL,77.03,2536.02,,0,0,1,0,0,0
+NS042-003416,20,One year,Fiber optic,76.88,1431.01,Electronic check,4,0,5,4,0,0
+NS042-002346,15,Two year,None,19.31,298.08,Credit card,2,0,5,17,0,0
+NS042-004169,23,Month-to-month,DSL,68.68,1510.65,,2,0,2,15,0,0
+NS042-006158,28,Month-to-month,DSL,58.6,,Electronic check,0,0,2,45,0,0
+NS042-005738,37,Two year,DSL,47.96,1683.39,Bank transfer,0,0,3,6,0,0
+NS042-003930,29,Month-to-month,Fiber optic,71.35,2058.1,Bank transfer,1,1,2,11,1,1
+NS042-001689,9,Month-to-month,Fiber optic,97.22,835.61,Mailed check,5,0,1,3,1,1
+NS042-003221,12,Two year,DSL,51.9,582.75,Bank transfer,0,0,1,5,0,0
+NS042-000135,8,Month-to-month,Fiber optic,101.18,836.14,Electronic check,2,0,3,16,1,1
+NS042-006718,37,One year,Fiber optic,88.79,3339.37,,1,0,3,5,0,0
+NS042-000832,8,Month-to-month,DSL,28.23,212.37,Bank transfer,4,0,1,4,1,1
+NS042-006911,25,One year,Fiber optic,85.58,2235.4,Electronic check,4,0,2,3,0,0
+NS042-004480,1,Month-to-month,DSL,57.76,54.33,Electronic check,1,0,1,5,1,1
+NS042-002550,35,Month-to-month,Fiber optic,102.11,3253.04,Bank transfer,2,0,4,5,1,1
+NS042-004341,31,Month-to-month,Fiber optic,91.74,2735.46,Mailed check,0,0,5,20,1,1
+NS042-000522,8,Month-to-month,None,20.09,147.58,Credit card,4,0,5,3,0,0
+NS042-002286,27,Two year,Fiber optic,87.53,2177.3,Mailed check,3,0,3,24,1,1
+NS042-003629,1,Month-to-month,Fiber optic,73.09,67.05,Mailed check,2,0,3,15,1,1
+NS042-001827,32,Month-to-month,Fiber optic,85.38,2859.54,Mailed check,2,0,1,9,0,0
+NS042-000503,32,Month-to-month,Fiber optic,100.83,2997.17,Electronic check,0,0,5,3,0,0
+NS042-006384,17,Month-to-month,DSL,77.68,1333.16,Credit card,2,0,4,30,0,0
+NS042-006091,32,Month-to-month,None,35.32,1128.54,Electronic check,1,0,3,18,0,0
+NS042-005178,16,Month-to-month,Fiber optic,116.26,1891.76,Electronic check,0,1,5,25,1,1
+NS042-006376,2,Month-to-month,Fiber optic,91.44,176.5,Mailed check,0,0,3,1,0,0
+NS042-005883,49,Two year,Fiber optic,92.63,4508.12,Bank transfer,2,0,5,7,0,0
+NS042-007709,45,One year,DSL,34.47,1627.21,Mailed check,3,1,3,7,0,0
+NS042-000496,19,Month-to-month,Fiber optic,84.25,1624.5,Mailed check,2,0,1,1,1,1
+NS042-003257,9,Month-to-month,Fiber optic,78.74,688.15,Credit card,3,0,5,6,0,0
+NS042-001789,4,Month-to-month,DSL,29.3,113.42,Electronic check,2,0,3,5,0,0
+NS042-005190,28,One year,Fiber optic,89.5,2603.99,Bank transfer,4,0,1,5,1,1
+NS042-006936,11,Two year,None,18.0,181.08,Credit card,5,0,1,6,0,0
+NS042-003602,38,Month-to-month,None,26.84,1010.33,Electronic check,1,0,1,19,0,0
+NS042-004420,33,Month-to-month,None,31.17,1065.0,Mailed check,0,0,3,5,0,0
+NS042-000620,21,One year,Fiber optic,91.74,1906.51,Electronic check,0,0,5,24,0,0
+NS042-004672,12,Month-to-month,DSL,48.13,530.79,Electronic check,0,0,2,32,1,1
+NS042-003353,22,Month-to-month,Fiber optic,61.9,1423.04,Bank transfer,1,0,2,11,0,0
+NS042-004832,28,One year,Fiber optic,98.73,2576.12,Credit card,1,0,3,4,0,0
+NS042-003001,15,One year,Fiber optic,66.58,,Electronic check,1,0,1,23,0,0
+NS042-006616,13,Month-to-month,DSL,48.11,652.95,Bank transfer,1,0,5,5,0,0
+NS042-005038,29,Two year,DSL,49.95,1393.94,Mailed check,3,0,2,6,0,0
+NS042-005671,49,Two year,DSL,56.44,2722.64,Mailed check,1,0,1,7,0,0
+NS042-005022,5,Two year,Fiber optic,76.13,382.76,Electronic check,3,0,2,2,1,1
+NS042-005959,16,Month-to-month,None,22.26,356.43,,2,0,1,25,0,0
+NS042-007033,44,Month-to-month,DSL,58.2,2397.95,Electronic check,4,0,2,8,0,0
+NS042-001986,18,Month-to-month,Fiber optic,73.26,1339.91,Electronic check,2,0,3,9,0,0
+NS042-004539,19,Month-to-month,DSL,65.89,1288.31,Credit card,1,0,1,2,0,0
+NS042-004667,69,Month-to-month,DSL,50.66,3383.92,Credit card,2,0,2,11,1,1
+NS042-006223,25,Month-to-month,DSL,70.07,1694.27,Electronic check,2,0,1,2,0,0
+NS042-005386,4,Month-to-month,Fiber optic,86.28,351.27,Electronic check,1,0,5,18,1,1
+NS042-001594,72,Two year,None,24.84,1861.76,Mailed check,1,0,5,15,0,0
+NS042-003277,26,Month-to-month,None,43.27,1143.94,Credit card,1,0,5,17,0,0
+NS042-002327,7,Month-to-month,Fiber optic,84.11,556.67,Mailed check,3,0,1,5,1,1
+NS042-006632,43,Two year,None,43.98,1930.61,Credit card,0,0,2,5,0,0
+NS042-000155,5,One year,DSL,60.88,293.2,Mailed check,2,0,1,13,0,0
+NS042-000431,37,One year,Fiber optic,93.11,3102.56,Electronic check,2,1,5,35,0,0
+NS042-000245,35,Two year,DSL,35.58,1243.18,Electronic check,2,0,5,4,0,0
+NS042-003507,42,Two year,Fiber optic,76.89,3380.14,Credit card,3,0,3,2,0,0
+NS042-006846,9,Month-to-month,Fiber optic,92.77,840.4,Bank transfer,1,0,2,1,1,1
+NS042-006773,72,Two year,Fiber optic,73.62,5335.41,Bank transfer,1,1,3,6,0,0
+NS042-005677,48,One year,DSL,58.36,2798.1,Bank transfer,3,0,2,17,0,0
+NS042-004618,10,Month-to-month,None,18.0,181.17,Mailed check,1,0,1,15,0,0
+NS042-005582,32,Month-to-month,Fiber optic,100.29,3321.07,Mailed check,2,0,4,5,1,1
+NS042-001339,8,Month-to-month,Fiber optic,97.23,703.12,Credit card,1,0,3,21,1,1
+NS042-004613,50,Month-to-month,DSL,26.83,1407.4,Mailed check,0,1,2,2,0,0
+NS042-006305,46,Month-to-month,None,18.0,790.96,Credit card,2,0,4,22,0,0
+NS042-004015,32,Month-to-month,DSL,69.71,2257.0,Bank transfer,2,0,4,9,0,0
+NS042-006373,72,One year,Fiber optic,72.01,5206.9,Bank transfer,1,0,3,12,0,0
+NS042-003233,39,Month-to-month,None,25.62,979.84,Mailed check,2,0,4,19,1,1
+NS042-004089,35,Month-to-month,None,25.51,930.63,Electronic check,1,0,5,18,0,0
+NS042-002440,20,Two year,Fiber optic,72.63,1491.29,Mailed check,1,0,3,8,0,0
+NS042-001386,19,One year,Fiber optic,89.41,1752.1,Bank transfer,0,0,5,2,0,0
+NS042-002250,6,Month-to-month,Fiber optic,87.43,520.17,Bank transfer,1,1,1,49,1,1
+NS042-002125,19,Month-to-month,Fiber optic,83.86,1442.5,Electronic check,2,0,3,1,1,1
+NS042-002352,27,Month-to-month,DSL,56.12,1481.48,Mailed check,1,0,4,3,1,1
+NS042-002896,24,Two year,Fiber optic,97.56,2182.08,Mailed check,0,0,2,36,0,0
+NS042-002367,19,Month-to-month,None,18.0,351.59,Mailed check,0,1,2,1,0,0
+NS042-005651,23,Month-to-month,DSL,57.91,1250.35,Bank transfer,3,0,4,1,0,0
+NS042-006236,50,Month-to-month,Fiber optic,83.06,3836.05,Electronic check,2,0,1,7,0,0
+NS042-001155,16,Month-to-month,None,35.15,519.22,Bank transfer,0,0,5,2,0,0
+NS042-000232,10,Two year,Fiber optic,93.23,929.08,Electronic check,0,1,1,12,1,1
+NS042-000665,10,One year,Fiber optic,84.13,807.91,Mailed check,1,0,2,15,0,0
+NS042-004842,42,Month-to-month,DSL,75.36,3298.03,Mailed check,2,0,5,37,0,0
+NS042-000249,7,Month-to-month,Fiber optic,84.18,608.38,Mailed check,0,0,3,1,1,1
+NS042-002350,25,Month-to-month,Fiber optic,88.02,2302.94,Bank transfer,1,0,3,10,0,0
+NS042-007998,10,Month-to-month,DSL,26.37,259.47,Credit card,2,0,2,0,0,0
+NS042-005171,16,One year,None,18.0,281.61,Credit card,2,0,3,13,1,1
+NS042-003072,16,Two year,Fiber optic,99.69,1447.58,Electronic check,3,1,2,17,0,0
+NS042-005433,49,Month-to-month,DSL,58.77,2782.71,Credit card,1,0,2,7,0,0
+NS042-002485,14,Month-to-month,Fiber optic,83.77,1211.42,,1,0,4,1,0,0
+NS042-003053,22,One year,DSL,44.86,913.43,Electronic check,1,0,5,3,0,0
+NS042-001397,33,Two year,DSL,53.43,1718.59,Bank transfer,2,0,2,40,0,0
+NS042-004472,22,One year,Fiber optic,90.8,1863.87,Bank transfer,2,0,1,0,1,1
+NS042-006173,32,Month-to-month,DSL,47.1,1527.41,Credit card,1,1,2,14,0,0
+NS042-001731,28,Month-to-month,DSL,58.82,1599.76,Mailed check,1,1,1,5,1,1
+NS042-001019,16,Month-to-month,Fiber optic,95.3,1504.9,,1,1,1,6,1,1
+NS042-003071,9,Two year,DSL,62.16,567.86,Credit card,1,1,2,2,0,0
+NS042-001098,13,Two year,None,19.08,259.49,Bank transfer,0,0,3,1,0,0
+NS042-007680,72,Two year,None,46.68,3300.11,Electronic check,2,0,3,9,0,0
+NS042-002454,59,One year,DSL,64.01,3508.29,Credit card,3,0,5,22,0,0
+NS042-002349,30,Month-to-month,Fiber optic,91.92,2494.28,Mailed check,3,0,4,10,0,0
+NS042-000056,11,Month-to-month,Fiber optic,85.88,947.65,Electronic check,2,0,4,3,0,0
+NS042-004786,72,Month-to-month,DSL,37.56,2442.93,Electronic check,0,0,5,18,0,0
+NS042-005652,10,One year,DSL,47.34,462.69,Credit card,0,0,2,1,0,0
+NS042-006118,28,Two year,Fiber optic,69.6,1957.42,Credit card,1,0,3,12,0,0
+NS042-006053,40,Month-to-month,Fiber optic,76.83,2784.7,Mailed check,3,0,3,15,0,0
+NS042-002089,20,Month-to-month,DSL,49.86,969.55,Mailed check,1,0,1,6,0,0
+NS042-003679,14,Month-to-month,DSL,49.11,636.71,Electronic check,0,0,3,7,1,1
+NS042-002021,68,Month-to-month,Fiber optic,82.7,5820.78,Mailed check,4,0,3,20,0,0
+NS042-007616,30,Month-to-month,DSL,48.73,1324.77,Electronic check,1,0,2,5,0,0
+NS042-007701,18,Month-to-month,Fiber optic,112.46,2058.91,Credit card,1,1,4,5,0,0
+NS042-000003,10,One year,DSL,49.15,479.9,Mailed check,1,0,1,2,1,0
+NS042-003339,39,Month-to-month,Fiber optic,88.87,3478.7,Credit card,3,0,1,7,0,0
+NS042-004056,23,Month-to-month,DSL,46.17,1106.47,Electronic check,2,0,2,4,0,0
+NS042-004346,25,One year,Fiber optic,60.22,1497.22,Bank transfer,2,0,1,37,0,0
+NS042-004968,41,Month-to-month,Fiber optic,63.25,2555.52,Electronic check,2,0,1,7,1,1
+NS042-006249,59,Month-to-month,Fiber optic,80.41,4657.54,Bank transfer,1,0,5,33,0,0
+NS042-000425,22,Two year,None,18.0,371.88,Credit card,0,0,4,25,0,0
+NS042-005205,14,Month-to-month,DSL,35.14,487.06,Electronic check,2,0,5,5,0,0
+NS042-000220,15,Month-to-month,DSL,85.23,1309.62,Electronic check,1,0,4,5,0,0
+NS042-007851,16,Two year,Fiber optic,91.66,1446.54,Mailed check,0,0,4,0,0,0
+NS042-003501,28,One year,Fiber optic,86.86,2407.26,Mailed check,0,1,5,8,0,0
+NS042-005912,20,Month-to-month,DSL,31.87,637.65,Electronic check,4,0,2,4,0,0
+NS042-004045,17,Month-to-month,Fiber optic,93.0,1654.98,Electronic check,2,0,1,3,1,1
+NS042-005751,70,Month-to-month,Fiber optic,92.71,6623.41,Bank transfer,0,1,4,7,0,0
+NS042-003054,72,One year,Fiber optic,90.88,6261.12,Electronic check,2,0,5,12,0,0
+NS042-004084,24,Month-to-month,Fiber optic,99.59,2504.17,Bank transfer,0,0,5,3,0,0
+NS042-005096,4,One year,None,25.51,104.17,Bank transfer,0,1,4,32,0,0
+NS042-006157,33,Month-to-month,DSL,68.52,2307.85,Bank transfer,1,0,5,20,0,0
+NS042-007909,35,Month-to-month,DSL,78.03,2492.1,Electronic check,4,0,5,13,0,0
+NS042-003511,30,One year,Fiber optic,96.19,2780.16,Mailed check,2,0,3,34,1,1
+NS042-001238,6,Month-to-month,DSL,37.5,223.79,Electronic check,1,0,2,3,0,0
+NS042-002315,72,Month-to-month,None,18.77,1267.69,Mailed check,3,1,5,5,0,0
+NS042-005497,34,Month-to-month,Fiber optic,67.93,2367.45,Electronic check,2,1,1,0,0,0
+NS042-005648,28,Month-to-month,Fiber optic,84.8,2234.8,Electronic check,2,0,3,1,0,0
+NS042-005640,60,Month-to-month,None,18.0,991.16,,2,0,3,13,0,0
+NS042-001798,15,One year,Fiber optic,88.32,1195.31,Bank transfer,4,0,2,41,1,1
+NS042-000035,12,Month-to-month,DSL,50.73,559.84,Mailed check,1,0,3,8,0,0
+NS042-006795,9,One year,Fiber optic,94.62,790.51,,0,0,4,25,0,0
+NS042-005186,8,Month-to-month,None,37.27,270.56,Credit card,1,0,4,5,0,0
+NS042-006393,6,Month-to-month,Fiber optic,75.03,458.07,Bank transfer,0,0,2,34,1,1
+NS042-007795,20,One year,Fiber optic,90.6,1854.52,Electronic check,2,0,5,47,0,1
+NS042-007724,52,Two year,Fiber optic,78.46,,Credit card,0,0,1,3,0,0
+NS042-006106,39,Two year,Fiber optic,101.14,3887.43,Electronic check,1,0,4,5,0,0
+NS042-007409,55,Month-to-month,None,27.5,1558.35,Mailed check,0,1,4,6,0,0
+NS042-003680,19,One year,DSL,59.04,1074.27,Electronic check,1,0,2,13,1,0
+NS042-004419,19,Month-to-month,Fiber optic,96.81,1721.91,Bank transfer,2,0,2,11,1,1
+NS042-000712,16,Two year,DSL,71.04,1081.22,Bank transfer,2,0,2,10,0,0
+NS042-006086,16,Month-to-month,None,18.0,289.68,Electronic check,0,1,2,6,1,1
+NS042-005075,19,Month-to-month,DSL,47.65,924.45,Electronic check,0,0,2,14,0,0
+NS042-005971,72,Month-to-month,DSL,33.36,2294.88,Mailed check,2,0,5,8,0,0
+NS042-001924,22,Month-to-month,None,18.0,399.62,Credit card,0,0,1,14,0,0
+NS042-000387,36,Two year,DSL,63.84,2071.35,Bank transfer,1,0,1,10,0,0
+NS042-003379,6,Two year,DSL,64.36,356.71,Mailed check,3,0,3,36,1,1
+NS042-001883,9,One year,Fiber optic,95.73,785.85,Electronic check,1,0,4,7,1,1
+NS042-003411,26,Month-to-month,Fiber optic,95.62,2397.61,Credit card,0,1,3,4,0,0
+NS042-004868,32,Month-to-month,DSL,51.55,1546.75,Electronic check,2,1,1,20,1,1
+NS042-004783,13,One year,Fiber optic,100.79,1248.8,Mailed check,1,0,1,1,0,0
+NS042-004683,15,One year,Fiber optic,72.38,1119.65,Electronic check,2,0,5,14,0,0
+NS042-002503,27,Two year,Fiber optic,86.39,2136.17,Credit card,1,0,3,2,0,0
+NS042-007917,72,Month-to-month,DSL,45.58,3308.0,Mailed check,0,1,2,3,0,0
+NS042-004507,28,Month-to-month,DSL,73.74,1971.66,Credit card,0,0,5,2,0,0
+NS042-002547,7,Month-to-month,DSL,74.42,,Electronic check,3,0,5,10,1,1
+NS042-003318,46,Month-to-month,Fiber optic,94.54,4330.7,Credit card,4,0,4,8,1,1
+NS042-001906,26,Month-to-month,Fiber optic,98.85,2412.73,Credit card,2,0,1,8,1,1
+NS042-002030,11,Month-to-month,Fiber optic,70.42,706.97,Credit card,1,0,4,1,0,0
+NS042-002102,54,Two year,DSL,66.47,3688.89,Bank transfer,3,0,1,2,0,0
+NS042-004255,18,Month-to-month,DSL,55.96,1037.23,Electronic check,0,0,1,15,0,0
+NS042-005502,6,Month-to-month,DSL,40.81,245.57,Electronic check,2,0,1,11,1,1
+NS042-000498,72,Month-to-month,Fiber optic,88.03,5870.52,Bank transfer,2,0,5,33,0,0
+NS042-003990,34,Two year,DSL,23.97,780.96,Mailed check,1,0,3,5,0,0
+NS042-007395,4,Two year,DSL,60.03,224.71,Credit card,1,0,4,1,0,0
+NS042-001633,42,One year,Fiber optic,112.83,4639.26,Electronic check,1,0,1,9,0,0
+NS042-007037,34,One year,Fiber optic,71.2,2246.37,Credit card,4,0,3,0,0,0
+NS042-005845,63,Two year,DSL,65.02,4051.31,Mailed check,3,0,5,12,0,0
+NS042-007791,6,Month-to-month,Fiber optic,82.88,474.04,Mailed check,2,0,3,19,1,1
+NS042-000268,6,Month-to-month,Fiber optic,82.27,476.24,Bank transfer,3,0,3,2,0,0
+NS042-001519,42,Month-to-month,DSL,71.3,3047.56,Credit card,2,0,1,1,1,1
+NS042-004584,7,One year,Fiber optic,76.69,544.81,Electronic check,3,1,3,2,1,1
+NS042-000980,39,Two year,DSL,46.4,1723.28,Credit card,3,0,1,1,0,0
+NS042-007710,22,Month-to-month,None,26.92,582.79,Credit card,3,0,3,5,0,0
+NS042-006366,2,Month-to-month,DSL,55.95,114.68,Electronic check,1,1,2,13,1,1
+NS042-007352,27,Two year,Fiber optic,73.43,2003.03,Credit card,0,0,5,4,0,0
+NS042-000674,17,One year,Fiber optic,96.62,1538.87,Credit card,1,1,2,4,0,1
+NS042-002921,20,Month-to-month,DSL,45.23,933.04,Electronic check,2,0,3,10,0,0
+NS042-004926,25,Month-to-month,None,18.0,431.24,Credit card,3,0,3,5,0,0
+NS042-002787,22,Month-to-month,DSL,70.84,1480.84,Bank transfer,4,1,1,27,1,1
+NS042-001549,6,Month-to-month,DSL,49.62,269.64,Credit card,4,0,4,19,1,1
+NS042-001272,5,Month-to-month,Fiber optic,81.56,375.68,Electronic check,5,0,1,24,1,1
+NS042-007896,44,One year,Fiber optic,101.9,4380.62,Electronic check,3,0,1,4,0,0
+NS042-005163,18,Month-to-month,Fiber optic,109.71,1798.44,Mailed check,2,0,5,13,0,0
+NS042-002916,72,Month-to-month,None,24.9,1724.85,Electronic check,2,0,4,12,0,0
+NS042-001490,9,Month-to-month,DSL,53.71,500.5,Bank transfer,1,0,1,2,0,0
+NS042-002535,36,One year,DSL,54.83,1819.62,Electronic check,1,0,5,39,0,0
+NS042-006910,13,One year,Fiber optic,77.26,1025.68,Credit card,1,1,5,5,0,0
+NS042-002382,72,Month-to-month,Fiber optic,60.29,4380.83,Mailed check,1,0,1,0,0,0
+NS042-000836,9,One year,DSL,55.19,461.98,Credit card,2,1,5,9,0,0
+NS042-000960,63,Month-to-month,DSL,48.6,2783.95,Mailed check,3,1,2,20,0,0
+NS042-003633,32,Month-to-month,Fiber optic,83.76,2563.82,Bank transfer,3,0,1,3,1,1
+NS042-002804,28,Month-to-month,DSL,63.06,1768.01,Mailed check,1,0,1,8,1,1
+NS042-001915,22,Month-to-month,Fiber optic,97.28,2242.67,Electronic check,1,0,5,2,1,1
+NS042-004902,25,Month-to-month,Fiber optic,71.78,1772.23,Mailed check,1,0,3,22,1,1
+NS042-004692,32,One year,Fiber optic,89.38,2892.74,Credit card,2,0,2,10,0,0
+NS042-000574,72,Two year,DSL,54.84,3889.15,Bank transfer,1,0,4,6,0,0
+NS042-000929,4,One year,None,25.02,102.34,Electronic check,2,0,4,5,0,0
+NS042-005339,20,Month-to-month,None,24.73,518.94,Bank transfer,1,0,5,17,0,0
+NS042-003184,21,Month-to-month,Fiber optic,76.5,1568.93,Credit card,0,0,3,1,0,0
+NS042-005265,62,Month-to-month,Fiber optic,78.84,4584.15,Bank transfer,2,0,4,1,0,0
+NS042-007499,15,Month-to-month,DSL,54.35,769.86,Bank transfer,2,0,4,13,0,0
+NS042-001866,42,Two year,Fiber optic,79.95,3097.03,Electronic check,1,0,5,2,0,0
+NS042-007192,48,One year,DSL,41.62,1833.37,Electronic check,1,1,5,6,0,0
+NS042-005467,13,Month-to-month,DSL,44.22,582.03,Credit card,2,0,1,11,0,0
+NS042-007257,31,Two year,Fiber optic,83.52,2610.76,Electronic check,0,1,2,10,0,0
+NS042-007038,17,Two year,Fiber optic,91.93,1410.57,Mailed check,0,0,4,7,0,0
+NS042-005841,17,Month-to-month,None,18.74,324.42,Credit card,4,0,5,8,1,1
+NS042-002574,17,Month-to-month,Fiber optic,97.88,1566.47,Credit card,3,0,5,28,0,0
+NS042-002973,31,Two year,DSL,64.0,1822.19,Credit card,2,0,3,2,0,0
+NS042-002450,49,One year,Fiber optic,72.9,3249.31,Electronic check,4,0,4,30,1,1
+NS042-007587,33,Two year,Fiber optic,79.33,2635.17,Mailed check,3,0,3,2,0,0
+NS042-001383,22,Two year,Fiber optic,89.45,1912.45,Mailed check,1,0,3,7,0,0
+NS042-006830,10,Month-to-month,Fiber optic,85.83,898.31,Electronic check,0,0,5,5,0,0
+NS042-000353,25,One year,DSL,58.25,1311.12,Credit card,1,0,4,7,0,0
+NS042-002437,72,One year,DSL,75.55,5271.9,Bank transfer,2,0,2,60,1,1
+NS042-001683,9,Month-to-month,None,18.0,148.23,Electronic check,1,1,1,5,0,0
+NS042-003253,13,Month-to-month,DSL,43.13,509.99,Credit card,0,0,1,2,0,0
+NS042-001772,44,One year,DSL,73.54,2958.09,Electronic check,1,0,3,11,0,0
+NS042-003038,30,Month-to-month,None,38.03,1089.81,Mailed check,1,0,4,23,0,0
+NS042-003939,16,Month-to-month,Fiber optic,108.37,1635.36,Electronic check,1,0,5,6,1,1
+NS042-005375,23,One year,None,29.59,643.96,Bank transfer,2,0,2,1,0,0
+NS042-007190,48,Month-to-month,Fiber optic,75.79,3387.79,Bank transfer,2,0,4,9,1,1
+NS042-004191,8,One year,Fiber optic,92.62,745.63,Electronic check,2,0,2,23,1,1
+NS042-003285,29,One year,Fiber optic,71.47,2037.74,Electronic check,0,0,3,5,0,0
+NS042-006620,72,Two year,None,23.98,1810.25,Bank transfer,1,0,2,2,0,0
+NS042-007461,4,One year,Fiber optic,89.69,372.55,Bank transfer,0,0,3,43,0,0
+NS042-006739,8,Month-to-month,None,39.01,289.22,Bank transfer,0,0,3,54,0,0
+NS042-006316,10,Month-to-month,None,18.0,169.41,Credit card,1,0,1,4,0,0
+NS042-003734,22,Month-to-month,Fiber optic,88.52,1924.19,Credit card,0,0,1,9,0,0
+NS042-001121,4,Month-to-month,DSL,48.68,187.0,Electronic check,0,0,3,16,0,0
+NS042-005271,62,Two year,DSL,68.33,4095.26,Bank transfer,0,0,4,2,0,0
+NS042-001715,32,One year,Fiber optic,87.49,2857.71,Credit card,5,0,1,13,0,0
+NS042-006664,13,Month-to-month,Fiber optic,85.06,1046.85,Electronic check,2,0,4,16,0,0
+NS042-004156,34,Two year,None,20.53,729.41,Electronic check,1,0,4,2,0,0
+NS042-002597,42,Month-to-month,Fiber optic,81.74,3308.36,Mailed check,3,0,1,2,0,0
+NS042-004929,23,Month-to-month,Fiber optic,68.69,1508.93,Bank transfer,2,0,5,18,1,1
+NS042-001776,10,One year,Fiber optic,83.02,752.5,Credit card,2,0,3,6,0,0
+NS042-005556,44,Month-to-month,DSL,55.95,2363.72,Credit card,1,0,1,17,0,0
+NS042-006999,35,One year,Fiber optic,97.2,3130.86,Credit card,1,0,2,0,0,0
+NS042-005514,67,Month-to-month,None,25.27,1658.2,Bank transfer,2,1,5,2,0,0
+NS042-004353,13,Month-to-month,DSL,45.98,557.68,Mailed check,0,0,3,4,1,1
+NS042-006486,20,Month-to-month,DSL,50.69,917.75,Electronic check,1,1,1,1,0,0
+NS042-006261,19,Month-to-month,DSL,71.3,1257.08,Electronic check,2,0,3,3,1,1
+NS042-004706,10,Month-to-month,Fiber optic,77.36,727.56,Electronic check,0,0,5,12,1,1
+NS042-005918,3,Two year,DSL,47.0,143.29,Mailed check,3,0,4,1,0,0
+NS042-006408,18,One year,None,38.4,711.75,Bank transfer,1,1,2,11,0,0
+NS042-002922,28,Month-to-month,Fiber optic,62.54,1666.26,Electronic check,2,1,5,4,1,1
+NS042-007806,11,One year,DSL,54.63,575.56,Bank transfer,4,0,5,5,0,0
+NS042-003370,31,Two year,DSL,40.57,1207.11,Mailed check,2,1,1,2,0,0
+NS042-006696,41,Month-to-month,Fiber optic,100.12,4023.62,Credit card,0,0,1,21,1,1
+NS042-005399,19,Month-to-month,DSL,37.95,701.55,Credit card,1,0,3,7,0,0
+NS042-006986,9,One year,Fiber optic,92.76,803.77,Credit card,2,1,2,6,1,1
+NS042-006008,35,One year,Fiber optic,103.4,3398.36,,3,0,1,7,1,1
+NS042-004969,9,One year,Fiber optic,107.09,967.29,Electronic check,1,0,1,31,0,0
+NS042-000857,14,Two year,None,27.38,375.52,Mailed check,3,0,5,0,0,0
+NS042-001959,8,One year,DSL,53.9,403.94,Bank transfer,0,0,3,13,0,0
+NS042-007743,10,Two year,None,41.9,390.51,Credit card,1,0,4,13,0,0
+NS042-006351,15,Two year,DSL,49.61,694.1,Bank transfer,1,0,2,8,0,0
+NS042-006069,52,Month-to-month,Fiber optic,79.32,3953.86,Electronic check,2,0,3,8,0,0
+NS042-003292,57,One year,DSL,51.11,2820.22,Electronic check,2,0,2,13,0,1
+NS042-001727,35,Two year,Fiber optic,82.11,2610.52,Bank transfer,1,0,4,30,0,0
+NS042-005217,19,Month-to-month,Fiber optic,92.15,1755.98,Bank transfer,0,0,5,4,0,0
+NS042-001340,26,Month-to-month,Fiber optic,78.01,2034.48,Credit card,4,0,1,26,1,1
+NS042-005067,4,Month-to-month,Fiber optic,103.61,389.13,Credit card,3,0,4,12,0,0
+NS042-000201,9,Two year,None,37.27,340.21,Electronic check,3,0,3,6,0,0
+NS042-004588,15,One year,None,25.58,351.66,Mailed check,0,0,2,10,0,0
+NS042-002997,19,Month-to-month,Fiber optic,89.33,1535.56,Credit card,1,0,2,15,0,0
+NS042-006028,57,Two year,Fiber optic,88.34,4784.2,Mailed check,2,0,2,1,0,0
+NS042-007199,29,One year,Fiber optic,82.03,2286.43,Credit card,0,0,2,5,0,0
+NS042-001520,17,Month-to-month,DSL,56.12,934.01,Credit card,2,0,5,1,1,0
+NS042-000853,66,Two year,Fiber optic,97.45,6308.26,Electronic check,1,0,5,11,0,0
+NS042-000254,3,Month-to-month,DSL,47.64,148.16,Credit card,3,1,3,2,1,1
+NS042-005229,42,Month-to-month,None,27.8,1144.78,Electronic check,0,0,1,0,0,0
+NS042-004073,14,Month-to-month,Fiber optic,95.2,1215.13,Electronic check,1,0,4,9,1,1
+NS042-005670,14,One year,DSL,51.48,699.53,Mailed check,1,0,3,5,0,0
+NS042-000315,61,Month-to-month,Fiber optic,88.87,5189.79,Electronic check,1,0,5,25,1,1
+NS042-004844,45,Month-to-month,None,18.0,768.21,Credit card,1,0,5,23,1,1
+NS042-005992,29,Two year,Fiber optic,95.61,2640.34,Electronic check,2,0,1,0,0,1
+NS042-000894,28,One year,DSL,40.74,1193.04,Mailed check,0,1,1,8,0,0
+NS042-000916,54,Month-to-month,Fiber optic,85.56,4196.59,Mailed check,0,1,2,3,0,0
+NS042-006181,16,Month-to-month,DSL,50.56,785.15,Electronic check,1,0,5,0,0,0
+NS042-007077,44,Two year,Fiber optic,89.12,3989.15,Bank transfer,0,0,2,15,0,0
+NS042-001982,40,Two year,DSL,34.26,1424.85,Mailed check,0,0,3,34,0,0
+NS042-002155,48,Two year,DSL,46.99,2038.61,Credit card,0,0,3,6,0,0
+NS042-004049,22,One year,DSL,71.78,1537.77,Mailed check,0,0,3,7,0,0
+NS042-007633,38,One year,DSL,46.87,1826.35,Bank transfer,1,0,3,16,0,0
+NS042-007685,13,Two year,Fiber optic,72.7,953.97,Credit card,2,0,3,10,0,0
+NS042-006034,5,Two year,Fiber optic,112.91,514.22,Bank transfer,0,0,2,20,0,0
+NS042-000967,8,Month-to-month,Fiber optic,78.13,597.12,Mailed check,3,0,1,18,1,1
+NS042-007063,33,Month-to-month,None,22.18,715.23,Electronic check,0,1,1,21,0,0
+NS042-003899,18,Month-to-month,Fiber optic,73.07,1202.61,Electronic check,4,0,3,4,1,1
+NS042-006544,58,Month-to-month,DSL,72.03,4194.04,Bank transfer,2,1,2,22,0,0
+NS042-007756,32,Month-to-month,Fiber optic,104.63,3221.66,Bank transfer,1,0,5,10,0,0
+NS042-006067,9,Month-to-month,Fiber optic,92.56,868.0,Mailed check,0,0,3,0,1,1
+NS042-005680,30,Two year,Fiber optic,80.17,2487.64,Credit card,4,0,3,9,0,0
+NS042-003015,57,One year,Fiber optic,55.94,3151.36,Mailed check,4,1,2,8,0,0
+NS042-000236,39,Month-to-month,None,24.64,931.38,Bank transfer,2,0,4,0,0,0
+NS042-006735,27,Two year,None,34.44,961.02,Bank transfer,2,0,5,4,0,0
+NS042-003636,7,Two year,DSL,51.13,375.72,Electronic check,4,0,1,27,1,1
+NS042-006397,56,Month-to-month,Fiber optic,90.87,,Bank transfer,4,0,4,10,1,1
+NS042-005316,27,Month-to-month,Fiber optic,93.35,2466.01,Credit card,3,1,3,4,1,1
+NS042-004469,67,Month-to-month,Fiber optic,96.61,6562.96,Credit card,2,0,5,25,0,0
+NS042-000396,18,Two year,DSL,56.08,1002.35,Mailed check,2,0,2,15,0,0
+NS042-001254,42,Month-to-month,DSL,62.82,2442.34,Mailed check,3,0,3,1,0,0
+NS042-005689,11,Two year,Fiber optic,84.64,899.63,Mailed check,0,1,4,8,0,0
+NS042-006491,23,One year,Fiber optic,81.57,1815.52,Bank transfer,2,0,5,9,0,0
+NS042-005430,36,Month-to-month,DSL,60.9,2117.02,Bank transfer,2,1,1,6,0,0
+NS042-001657,31,Two year,DSL,49.43,1450.09,Credit card,1,0,1,3,0,0
+NS042-001719,44,Two year,Fiber optic,83.17,3741.3,Electronic check,1,0,3,6,0,0
+NS042-004915,48,Two year,None,18.01,832.92,Mailed check,1,1,3,12,0,0
+NS042-001868,35,Month-to-month,DSL,66.68,2104.1,Electronic check,1,0,1,0,1,1
+NS042-004589,72,Two year,DSL,67.64,4835.84,Credit card,1,0,5,27,0,0
+NS042-004732,38,Month-to-month,DSL,55.56,2011.25,Credit card,0,0,2,16,0,0
+NS042-001031,23,One year,Fiber optic,89.42,2063.31,Mailed check,2,0,5,2,0,0
+NS042-007741,17,Month-to-month,Fiber optic,75.46,1271.14,Bank transfer,0,0,1,31,1,1
+NS042-002586,27,Month-to-month,Fiber optic,69.57,1955.82,Bank transfer,1,0,1,5,1,1
+NS042-000512,34,Month-to-month,Fiber optic,55.31,1940.63,Bank transfer,2,1,4,7,1,1
+NS042-000204,11,Month-to-month,Fiber optic,87.14,978.63,Electronic check,1,0,2,2,0,0
+NS042-003804,20,Month-to-month,DSL,68.38,1295.08,Bank transfer,1,0,2,27,0,0
+NS042-006387,38,Month-to-month,Fiber optic,76.12,3006.52,Electronic check,3,0,3,4,1,1
+NS042-000915,42,Two year,Fiber optic,90.51,3557.91,Credit card,3,0,4,0,0,0
+NS042-002608,9,One year,DSL,50.86,428.31,Credit card,2,0,4,9,0,0
+NS042-005675,27,Two year,Fiber optic,80.15,1993.22,Bank transfer,3,1,4,4,0,0
+NS042-002675,23,Month-to-month,None,43.3,1029.79,Mailed check,0,0,2,0,0,0
+NS042-005775,35,Month-to-month,None,19.16,681.42,Bank transfer,1,1,1,2,0,0
+NS042-001139,9,One year,DSL,50.99,470.05,Electronic check,0,0,4,9,0,0
+NS042-002428,44,One year,None,34.82,1538.79,Mailed check,0,0,2,6,1,0
+NS042-005028,48,One year,Fiber optic,98.37,4750.56,Bank transfer,1,0,4,6,1,0
+NS042-000041,17,Two year,DSL,45.14,732.4,Mailed check,1,0,4,11,0,0
+NS042-005413,46,Month-to-month,Fiber optic,81.73,3802.29,Electronic check,2,0,2,29,0,0
+NS042-006949,9,Two year,Fiber optic,72.7,644.36,Electronic check,3,0,5,1,0,0
+NS042-003961,59,Month-to-month,Fiber optic,69.43,3801.8,Electronic check,3,0,4,15,0,0
+NS042-003026,11,Month-to-month,Fiber optic,87.92,992.43,Credit card,0,0,1,21,1,1
+NS042-001997,8,Month-to-month,Fiber optic,63.38,512.01,Electronic check,0,0,4,4,0,0
+NS042-007137,63,Month-to-month,Fiber optic,109.51,6268.4,Mailed check,3,0,4,19,1,1
+NS042-002325,29,Two year,DSL,53.17,1394.4,Mailed check,0,0,4,20,0,0
+NS042-004453,30,One year,Fiber optic,81.81,2305.1,Mailed check,0,1,1,3,0,0
+NS042-000660,22,Month-to-month,Fiber optic,73.93,1510.79,Bank transfer,1,1,5,3,0,0
+NS042-006389,42,Month-to-month,Fiber optic,79.86,3405.15,Credit card,2,0,4,9,0,0
+NS042-006115,37,One year,DSL,47.73,1740.47,Bank transfer,1,1,5,5,0,0
+NS042-007860,27,One year,Fiber optic,92.19,2489.51,Bank transfer,3,0,4,7,0,0
+NS042-001024,20,One year,Fiber optic,84.16,1577.6,Electronic check,1,0,3,9,0,0
+NS042-000489,30,One year,DSL,51.04,1532.74,Credit card,0,0,3,11,0,0
+NS042-004989,57,Month-to-month,DSL,43.25,2536.52,Bank transfer,1,0,3,1,0,0
+NS042-003742,6,Two year,Fiber optic,72.09,407.45,Bank transfer,1,0,5,3,0,0
+NS042-007887,61,Month-to-month,DSL,50.18,3117.41,Bank transfer,0,0,5,13,0,0
+NS042-007244,33,Month-to-month,Fiber optic,90.29,2690.8,Mailed check,3,0,5,5,1,1
+NS042-006150,7,Two year,Fiber optic,90.44,624.2,Electronic check,2,0,4,2,1,1
+NS042-006105,34,Two year,DSL,66.87,2070.56,Bank transfer,2,0,1,13,0,0
+NS042-006608,12,Month-to-month,Fiber optic,102.04,1189.72,Bank transfer,2,0,3,0,0,0
+NS042-006953,5,One year,DSL,38.16,183.16,Credit card,4,0,4,8,0,0
+NS042-006343,18,Month-to-month,Fiber optic,91.71,1510.39,Credit card,0,0,4,8,0,0
+NS042-000125,10,Month-to-month,DSL,44.44,400.66,Bank transfer,2,0,1,8,0,0
+NS042-004791,24,Month-to-month,None,40.68,956.4,Credit card,1,0,5,14,0,0
+NS042-004221,32,Month-to-month,Fiber optic,75.33,2398.41,Bank transfer,1,1,4,0,0,0
+NS042-003291,49,One year,DSL,58.71,2709.37,Electronic check,2,0,3,6,0,0
+NS042-002097,72,Month-to-month,Fiber optic,82.09,5822.29,Credit card,3,0,4,7,0,0
+NS042-003355,11,Month-to-month,DSL,27.62,278.87,Credit card,1,0,4,13,0,0
+NS042-004013,9,Month-to-month,Fiber optic,79.5,669.59,Credit card,3,0,3,18,0,0
+NS042-007689,14,Month-to-month,Fiber optic,94.28,1338.27,Electronic check,2,0,1,13,1,1
+NS042-006293,8,Two year,Fiber optic,85.27,617.58,Credit card,1,0,5,1,0,0
+NS042-007418,7,Month-to-month,Fiber optic,79.26,525.25,Bank transfer,1,1,2,2,1,1
+NS042-000252,33,Month-to-month,DSL,40.61,1304.5,Electronic check,1,1,5,8,0,0
+NS042-004719,25,Month-to-month,Fiber optic,92.75,2155.16,Electronic check,3,1,3,8,1,1
+NS042-003881,33,Two year,Fiber optic,108.0,3572.72,Mailed check,3,0,5,8,1,1
+NS042-006980,34,Two year,Fiber optic,84.42,2997.73,Electronic check,1,1,3,24,0,0
+NS042-000896,27,Month-to-month,DSL,48.22,1290.42,Bank transfer,1,0,1,0,0,0
+NS042-005290,7,Month-to-month,None,18.0,116.47,Mailed check,1,0,3,15,0,0
+NS042-003122,17,Month-to-month,Fiber optic,97.61,1687.96,Bank transfer,1,0,2,3,1,1
+NS042-007353,34,One year,Fiber optic,87.7,3119.89,Electronic check,2,0,1,20,0,0
+NS042-001486,17,Two year,None,26.72,411.88,Credit card,0,0,3,6,0,0
+NS042-006001,17,Month-to-month,DSL,66.6,1044.15,Credit card,1,0,1,8,0,0
+NS042-004690,19,Month-to-month,Fiber optic,69.48,1273.54,Electronic check,1,0,1,3,1,1
+NS042-007752,25,Two year,Fiber optic,84.82,2012.21,Mailed check,4,0,4,19,0,0
+NS042-000814,54,Month-to-month,Fiber optic,96.23,4873.01,Mailed check,1,0,2,26,1,1
+NS042-003766,47,Month-to-month,Fiber optic,79.77,3791.52,Mailed check,1,0,5,7,0,0
+NS042-002578,36,Month-to-month,Fiber optic,90.26,3050.77,Credit card,0,0,1,6,0,0
+NS042-004386,13,Month-to-month,None,19.91,265.03,Bank transfer,5,0,4,11,1,1
+NS042-001495,14,One year,Fiber optic,73.52,960.21,Bank transfer,0,0,2,1,0,0
+NS042-003207,15,Month-to-month,Fiber optic,78.22,1106.46,Electronic check,1,0,2,11,1,1
+NS042-007339,7,Two year,Fiber optic,85.48,603.91,Bank transfer,1,0,5,13,0,0
+NS042-007923,16,One year,DSL,65.97,1093.14,Electronic check,0,0,3,15,0,0
+NS042-002704,15,One year,DSL,66.96,955.22,Electronic check,0,0,1,3,0,0
+NS042-006657,35,Two year,None,24.98,822.95,Credit card,3,1,5,6,0,0
+NS042-000994,7,Two year,None,19.54,139.76,Bank transfer,4,0,2,13,0,0
+NS042-007230,67,Month-to-month,DSL,62.22,3808.53,Credit card,3,1,4,21,0,0
+NS042-006684,33,Month-to-month,DSL,51.9,1760.93,Credit card,1,0,4,14,0,0
+NS042-000971,34,Month-to-month,DSL,54.94,1755.57,,2,0,4,6,1,0
+NS042-006991,29,Month-to-month,None,18.0,541.23,Bank transfer,1,0,3,34,0,0
+NS042-003898,45,Month-to-month,DSL,57.61,2640.24,Electronic check,0,0,4,7,0,0
+NS042-001370,21,Month-to-month,DSL,51.69,983.31,Credit card,0,1,1,7,0,0
+NS042-006711,44,Two year,Fiber optic,86.25,3630.22,Mailed check,0,1,2,1,0,0
+NS042-007605,33,Two year,Fiber optic,68.32,2314.09,Electronic check,1,0,4,1,0,0
+NS042-000087,22,Month-to-month,Fiber optic,90.05,1948.38,Electronic check,0,0,1,3,0,0
+NS042-006412,15,Month-to-month,DSL,61.97,966.12,Electronic check,3,1,1,1,0,0
+NS042-000078,11,One year,None,18.0,201.36,Mailed check,2,0,5,5,0,0
+NS042-002162,40,Month-to-month,DSL,46.44,1926.51,,0,0,5,9,0,0
+NS042-000474,24,Month-to-month,Fiber optic,77.64,1719.37,Electronic check,2,0,5,5,1,1
+NS042-002971,18,One year,Fiber optic,79.42,,Mailed check,3,0,2,3,1,1

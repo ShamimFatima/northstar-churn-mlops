@@ -1,0 +1,6 @@
+model,roc_auc,average_precision,recall,precision,f1
+balanced_logistic_regression,0.8064,0.5967,0.742,0.4714,0.5765
+logistic_regression,0.8063,0.5985,0.4104,0.6456,0.5018
+random_forest,0.7967,0.5884,0.6017,0.5226,0.5593
+hist_gradient_boosting,0.7913,0.5871,0.4123,0.6261,0.4968
+knn,0.7773,0.5561,0.3218,0.6161,0.4227

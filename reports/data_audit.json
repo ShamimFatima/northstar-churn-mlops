@@ -1,0 +1,39 @@
+{
+  "initial_rows": 8060,
+  "rows_after_deduplication": 8000,
+  "duplicate_rows_removed": 60,
+  "columns": [
+    "customer_id",
+    "tenure_months",
+    "contract",
+    "internet_service",
+    "monthly_charges",
+    "total_charges",
+    "payment_method",
+    "support_calls",
+    "senior_citizen",
+    "num_products",
+    "last_login_days",
+    "churn"
+  ],
+  "missing_values": {
+    "customer_id": 0,
+    "tenure_months": 0,
+    "contract": 0,
+    "internet_service": 1583,
+    "monthly_charges": 0,
+    "total_charges": 181,
+    "payment_method": 251,
+    "support_calls": 0,
+    "senior_citizen": 0,
+    "num_products": 0,
+    "last_login_days": 0,
+    "churn": 0
+  },
+  "churn_distribution": {
+    "0": 0.7426,
+    "1": 0.2574
+  },
+  "excluded_post_outcome_feature": "retention_call_made",
+  "suspicious_numeric_features": []
+}

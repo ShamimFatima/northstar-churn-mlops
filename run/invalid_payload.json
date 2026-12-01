@@ -1,0 +1,17 @@
+{
+  "customers": [
+    {
+      "customer_id": "X-BAD",
+      "tenure_months": 12,
+      "monthly_charges": 70.0,
+      "total_charges": 840.0,
+      "support_calls": 1,
+      "senior_citizen": 0,
+      "num_products": 2,
+      "last_login_days": 5,
+      "contract": "Weekly",
+      "internet_service": "Satellite",
+      "payment_method": "Credit card"
+    }
+  ]
+}

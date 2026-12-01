@@ -1,0 +1,30 @@
+{
+  "customers": [
+    {
+      "customer_id": "A-HIGH",
+      "tenure_months": 2,
+      "monthly_charges": 105.0,
+      "total_charges": 210.0,
+      "support_calls": 5,
+      "senior_citizen": 0,
+      "num_products": 1,
+      "last_login_days": 30,
+      "contract": "Month-to-month",
+      "internet_service": "Fiber optic",
+      "payment_method": "Electronic check"
+    },
+    {
+      "customer_id": "B-LOW",
+      "tenure_months": 60,
+      "monthly_charges": 50.0,
+      "total_charges": null,
+      "support_calls": 0,
+      "senior_citizen": 0,
+      "num_products": 4,
+      "last_login_days": 2,
+      "contract": "Two year",
+      "internet_service": "DSL",
+      "payment_method": null
+    }
+  ]
+}

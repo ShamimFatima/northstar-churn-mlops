@@ -1,0 +1,43 @@
+{
+  "customers": [
+    {
+      "customer_id": "NS007-000000",
+      "tenure_months": 64,
+      "contract": "Month-to-month",
+      "internet_service": "DSL",
+      "monthly_charges": 77.43,
+      "total_charges": 4561.63,
+      "payment_method": "Mailed check",
+      "support_calls": 1,
+      "senior_citizen": 0,
+      "num_products": 4,
+      "last_login_days": 11
+    },
+    {
+      "customer_id": "NS007-000001",
+      "tenure_months": 12,
+      "contract": "Two year",
+      "internet_service": "None",
+      "monthly_charges": 25.63,
+      "total_charges": 299.93,
+      "payment_method": "Electronic check",
+      "support_calls": 2,
+      "senior_citizen": 0,
+      "num_products": 3,
+      "last_login_days": 12
+    },
+    {
+      "customer_id": "NS007-000002",
+      "tenure_months": 14,
+      "contract": "One year",
+      "internet_service": "DSL",
+      "monthly_charges": 85.49,
+      "total_charges": 1227.59,
+      "payment_method": "Credit card",
+      "support_calls": 5,
+      "senior_citizen": 0,
+      "num_products": 3,
+      "last_login_days": 5
+    }
+  ]
+}

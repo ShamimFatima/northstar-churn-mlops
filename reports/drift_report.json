@@ -1,0 +1,68 @@
+{
+  "model_version": "1.0.0",
+  "batch": "data/incoming/batch_2024_07.csv",
+  "rows": 2000,
+  "features": {
+    "tenure_months": {
+      "psi": 0.0054,
+      "method": "binned",
+      "status": "OK"
+    },
+    "monthly_charges": {
+      "psi": 0.4524,
+      "method": "binned",
+      "status": "MAJOR"
+    },
+    "total_charges": {
+      "psi": 0.0678,
+      "method": "binned",
+      "status": "OK"
+    },
+    "support_calls": {
+      "psi": 0.5344,
+      "method": "categorical",
+      "status": "MAJOR"
+    },
+    "senior_citizen": {
+      "psi": 0.0005,
+      "method": "categorical",
+      "status": "OK"
+    },
+    "num_products": {
+      "psi": 0.0038,
+      "method": "categorical",
+      "status": "OK"
+    },
+    "last_login_days": {
+      "psi": 0.0067,
+      "method": "binned",
+      "status": "OK"
+    },
+    "contract": {
+      "psi": 0.0919,
+      "method": "categorical",
+      "status": "OK"
+    },
+    "internet_service": {
+      "psi": 0.0001,
+      "method": "categorical",
+      "status": "OK"
+    },
+    "payment_method": {
+      "psi": 0.001,
+      "method": "categorical",
+      "status": "OK"
+    }
+  },
+  "prediction": {
+    "reference_mean": 0.2566,
+    "batch_mean": 0.4172,
+    "reference_contact_rate": 0.7219,
+    "batch_contact_rate": 0.8865
+  },
+  "major_drift_features": [
+    "monthly_charges",
+    "support_calls"
+  ],
+  "recommendation": "RETRAIN_RECOMMENDED"
+}

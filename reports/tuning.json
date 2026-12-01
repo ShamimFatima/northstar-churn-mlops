@@ -1,0 +1,586 @@
+{
+  "best_cv_roc_auc": 0.8036917864406392,
+  "best_params": {
+    "model__l2_regularization": 0.1791236257104365,
+    "model__learning_rate": 0.05679563707774164,
+    "model__max_iter": 152,
+    "model__max_leaf_nodes": 9,
+    "model__min_samples_leaf": 69
+  },
+  "business_cost": {
+    "false_negative_cost": 500,
+    "contact_cost": 50
+  },
+  "threshold_0_50": {
+    "threshold": 0.5,
+    "false_negatives": 1000,
+    "contacts": 1010,
+    "total_cost": 550500
+  },
+  "contact_nobody": {
+    "threshold": 1.01,
+    "false_negatives": 1647,
+    "contacts": 0,
+    "total_cost": 823500
+  },
+  "contact_everybody": {
+    "threshold": 0.0,
+    "false_negatives": 0,
+    "contacts": 6400,
+    "total_cost": 320000
+  },
+  "optimal_threshold": {
+    "threshold": 0.09,
+    "false_negatives": 82,
+    "contacts": 4590,
+    "total_cost": 270500
+  },
+  "threshold_search": [
+    {
+      "threshold": 0.05,
+      "false_negatives": 28,
+      "contacts": 5399,
+      "total_cost": 283950
+    },
+    {
+      "threshold": 0.06,
+      "false_negatives": 43,
+      "contacts": 5189,
+      "total_cost": 280950
+    },
+    {
+      "threshold": 0.07,
+      "false_negatives": 60,
+      "contacts": 4968,
+      "total_cost": 278400
+    },
+    {
+      "threshold": 0.08,
+      "false_negatives": 72,
+      "contacts": 4765,
+      "total_cost": 274250
+    },
+    {
+      "threshold": 0.09,
+      "false_negatives": 82,
+      "contacts": 4590,
+      "total_cost": 270500
+    },
+    {
+      "threshold": 0.1,
+      "false_negatives": 103,
+      "contacts": 4419,
+      "total_cost": 272450
+    },
+    {
+      "threshold": 0.11,
+      "false_negatives": 131,
+      "contacts": 4228,
+      "total_cost": 276900
+    },
+    {
+      "threshold": 0.12,
+      "false_negatives": 150,
+      "contacts": 4078,
+      "total_cost": 278900
+    },
+    {
+      "threshold": 0.13,
+      "false_negatives": 164,
+      "contacts": 3939,
+      "total_cost": 278950
+    },
+    {
+      "threshold": 0.14,
+      "false_negatives": 176,
+      "contacts": 3811,
+      "total_cost": 278550
+    },
+    {
+      "threshold": 0.15,
+      "false_negatives": 203,
+      "contacts": 3675,
+      "total_cost": 285250
+    },
+    {
+      "threshold": 0.16,
+      "false_negatives": 225,
+      "contacts": 3536,
+      "total_cost": 289300
+    },
+    {
+      "threshold": 0.17,
+      "false_negatives": 248,
+      "contacts": 3407,
+      "total_cost": 294350
+    },
+    {
+      "threshold": 0.18,
+      "false_negatives": 267,
+      "contacts": 3291,
+      "total_cost": 298050
+    },
+    {
+      "threshold": 0.19,
+      "false_negatives": 286,
+      "contacts": 3189,
+      "total_cost": 302450
+    },
+    {
+      "threshold": 0.2,
+      "false_negatives": 309,
+      "contacts": 3082,
+      "total_cost": 308600
+    },
+    {
+      "threshold": 0.21,
+      "false_negatives": 334,
+      "contacts": 2982,
+      "total_cost": 316100
+    },
+    {
+      "threshold": 0.22,
+      "false_negatives": 360,
+      "contacts": 2878,
+      "total_cost": 323900
+    },
+    {
+      "threshold": 0.23,
+      "false_negatives": 378,
+      "contacts": 2788,
+      "total_cost": 328400
+    },
+    {
+      "threshold": 0.24,
+      "false_negatives": 402,
+      "contacts": 2690,
+      "total_cost": 335500
+    },
+    {
+      "threshold": 0.25,
+      "false_negatives": 431,
+      "contacts": 2595,
+      "total_cost": 345250
+    },
+    {
+      "threshold": 0.26,
+      "false_negatives": 455,
+      "contacts": 2515,
+      "total_cost": 353250
+    },
+    {
+      "threshold": 0.27,
+      "false_negatives": 481,
+      "contacts": 2433,
+      "total_cost": 362150
+    },
+    {
+      "threshold": 0.28,
+      "false_negatives": 508,
+      "contacts": 2334,
+      "total_cost": 370700
+    },
+    {
+      "threshold": 0.29,
+      "false_negatives": 527,
+      "contacts": 2253,
+      "total_cost": 376150
+    },
+    {
+      "threshold": 0.3,
+      "false_negatives": 557,
+      "contacts": 2168,
+      "total_cost": 386900
+    },
+    {
+      "threshold": 0.31,
+      "false_negatives": 579,
+      "contacts": 2096,
+      "total_cost": 394300
+    },
+    {
+      "threshold": 0.32,
+      "false_negatives": 599,
+      "contacts": 2032,
+      "total_cost": 401100
+    },
+    {
+      "threshold": 0.33,
+      "false_negatives": 616,
+      "contacts": 1969,
+      "total_cost": 406450
+    },
+    {
+      "threshold": 0.34,
+      "false_negatives": 641,
+      "contacts": 1885,
+      "total_cost": 414750
+    },
+    {
+      "threshold": 0.35,
+      "false_negatives": 670,
+      "contacts": 1804,
+      "total_cost": 425200
+    },
+    {
+      "threshold": 0.36,
+      "false_negatives": 691,
+      "contacts": 1738,
+      "total_cost": 432400
+    },
+    {
+      "threshold": 0.37,
+      "false_negatives": 711,
+      "contacts": 1679,
+      "total_cost": 439450
+    },
+    {
+      "threshold": 0.38,
+      "false_negatives": 735,
+      "contacts": 1627,
+      "total_cost": 448850
+    },
+    {
+      "threshold": 0.39,
+      "false_negatives": 760,
+      "contacts": 1556,
+      "total_cost": 457800
+    },
+    {
+      "threshold": 0.4,
+      "false_negatives": 777,
+      "contacts": 1511,
+      "total_cost": 464050
+    },
+    {
+      "threshold": 0.41,
+      "false_negatives": 804,
+      "contacts": 1451,
+      "total_cost": 474550
+    },
+    {
+      "threshold": 0.42,
+      "false_negatives": 820,
+      "contacts": 1399,
+      "total_cost": 479950
+    },
+    {
+      "threshold": 0.43,
+      "false_negatives": 844,
+      "contacts": 1340,
+      "total_cost": 489000
+    },
+    {
+      "threshold": 0.44,
+      "false_negatives": 871,
+      "contacts": 1282,
+      "total_cost": 499600
+    },
+    {
+      "threshold": 0.45,
+      "false_negatives": 894,
+      "contacts": 1226,
+      "total_cost": 508300
+    },
+    {
+      "threshold": 0.46,
+      "false_negatives": 919,
+      "contacts": 1166,
+      "total_cost": 517800
+    },
+    {
+      "threshold": 0.47,
+      "false_negatives": 934,
+      "contacts": 1130,
+      "total_cost": 523500
+    },
+    {
+      "threshold": 0.48,
+      "false_negatives": 956,
+      "contacts": 1095,
+      "total_cost": 532750
+    },
+    {
+      "threshold": 0.49,
+      "false_negatives": 975,
+      "contacts": 1051,
+      "total_cost": 540050
+    },
+    {
+      "threshold": 0.5,
+      "false_negatives": 1000,
+      "contacts": 1010,
+      "total_cost": 550500
+    },
+    {
+      "threshold": 0.51,
+      "false_negatives": 1016,
+      "contacts": 974,
+      "total_cost": 556700
+    },
+    {
+      "threshold": 0.52,
+      "false_negatives": 1037,
+      "contacts": 930,
+      "total_cost": 565000
+    },
+    {
+      "threshold": 0.53,
+      "false_negatives": 1054,
+      "contacts": 891,
+      "total_cost": 571550
+    },
+    {
+      "threshold": 0.54,
+      "false_negatives": 1072,
+      "contacts": 847,
+      "total_cost": 578350
+    },
+    {
+      "threshold": 0.55,
+      "false_negatives": 1094,
+      "contacts": 808,
+      "total_cost": 587400
+    },
+    {
+      "threshold": 0.56,
+      "false_negatives": 1113,
+      "contacts": 772,
+      "total_cost": 595100
+    },
+    {
+      "threshold": 0.57,
+      "false_negatives": 1133,
+      "contacts": 738,
+      "total_cost": 603400
+    },
+    {
+      "threshold": 0.58,
+      "false_negatives": 1156,
+      "contacts": 693,
+      "total_cost": 612650
+    },
+    {
+      "threshold": 0.59,
+      "false_negatives": 1170,
+      "contacts": 665,
+      "total_cost": 618250
+    },
+    {
+      "threshold": 0.6,
+      "false_negatives": 1188,
+      "contacts": 627,
+      "total_cost": 625350
+    },
+    {
+      "threshold": 0.61,
+      "false_negatives": 1201,
+      "contacts": 599,
+      "total_cost": 630450
+    },
+    {
+      "threshold": 0.62,
+      "false_negatives": 1221,
+      "contacts": 568,
+      "total_cost": 638900
+    },
+    {
+      "threshold": 0.63,
+      "false_negatives": 1237,
+      "contacts": 536,
+      "total_cost": 645300
+    },
+    {
+      "threshold": 0.64,
+      "false_negatives": 1255,
+      "contacts": 510,
+      "total_cost": 653000
+    },
+    {
+      "threshold": 0.65,
+      "false_negatives": 1289,
+      "contacts": 463,
+      "total_cost": 667650
+    },
+    {
+      "threshold": 0.66,
+      "false_negatives": 1306,
+      "contacts": 438,
+      "total_cost": 674900
+    },
+    {
+      "threshold": 0.67,
+      "false_negatives": 1321,
+      "contacts": 415,
+      "total_cost": 681250
+    },
+    {
+      "threshold": 0.68,
+      "false_negatives": 1338,
+      "contacts": 391,
+      "total_cost": 688550
+    },
+    {
+      "threshold": 0.69,
+      "false_negatives": 1350,
+      "contacts": 369,
+      "total_cost": 693450
+    },
+    {
+      "threshold": 0.7,
+      "false_negatives": 1369,
+      "contacts": 341,
+      "total_cost": 701550
+    },
+    {
+      "threshold": 0.71,
+      "false_negatives": 1384,
+      "contacts": 318,
+      "total_cost": 707900
+    },
+    {
+      "threshold": 0.72,
+      "false_negatives": 1399,
+      "contacts": 292,
+      "total_cost": 714100
+    },
+    {
+      "threshold": 0.73,
+      "false_negatives": 1416,
+      "contacts": 272,
+      "total_cost": 721600
+    },
+    {
+      "threshold": 0.74,
+      "false_negatives": 1437,
+      "contacts": 248,
+      "total_cost": 730900
+    },
+    {
+      "threshold": 0.75,
+      "false_negatives": 1449,
+      "contacts": 234,
+      "total_cost": 736200
+    },
+    {
+      "threshold": 0.76,
+      "false_negatives": 1465,
+      "contacts": 216,
+      "total_cost": 743300
+    },
+    {
+      "threshold": 0.77,
+      "false_negatives": 1477,
+      "contacts": 201,
+      "total_cost": 748550
+    },
+    {
+      "threshold": 0.78,
+      "false_negatives": 1497,
+      "contacts": 179,
+      "total_cost": 757450
+    },
+    {
+      "threshold": 0.79,
+      "false_negatives": 1516,
+      "contacts": 156,
+      "total_cost": 765800
+    },
+    {
+      "threshold": 0.8,
+      "false_negatives": 1526,
+      "contacts": 143,
+      "total_cost": 770150
+    },
+    {
+      "threshold": 0.81,
+      "false_negatives": 1538,
+      "contacts": 126,
+      "total_cost": 775300
+    },
+    {
+      "threshold": 0.82,
+      "false_negatives": 1553,
+      "contacts": 107,
+      "total_cost": 781850
+    },
+    {
+      "threshold": 0.83,
+      "false_negatives": 1563,
+      "contacts": 94,
+      "total_cost": 786200
+    },
+    {
+      "threshold": 0.84,
+      "false_negatives": 1577,
+      "contacts": 78,
+      "total_cost": 792400
+    },
+    {
+      "threshold": 0.85,
+      "false_negatives": 1586,
+      "contacts": 67,
+      "total_cost": 796350
+    },
+    {
+      "threshold": 0.86,
+      "false_negatives": 1596,
+      "contacts": 56,
+      "total_cost": 800800
+    },
+    {
+      "threshold": 0.87,
+      "false_negatives": 1610,
+      "contacts": 42,
+      "total_cost": 807100
+    },
+    {
+      "threshold": 0.88,
+      "false_negatives": 1619,
+      "contacts": 32,
+      "total_cost": 811100
+    },
+    {
+      "threshold": 0.89,
+      "false_negatives": 1629,
+      "contacts": 21,
+      "total_cost": 815550
+    },
+    {
+      "threshold": 0.9,
+      "false_negatives": 1636,
+      "contacts": 12,
+      "total_cost": 818600
+    },
+    {
+      "threshold": 0.91,
+      "false_negatives": 1641,
+      "contacts": 7,
+      "total_cost": 820850
+    },
+    {
+      "threshold": 0.92,
+      "false_negatives": 1644,
+      "contacts": 4,
+      "total_cost": 822200
+    },
+    {
+      "threshold": 0.93,
+      "false_negatives": 1646,
+      "contacts": 2,
+      "total_cost": 823100
+    },
+    {
+      "threshold": 0.94,
+      "false_negatives": 1647,
+      "contacts": 0,
+      "total_cost": 823500
+    },
+    {
+      "threshold": 0.95,
+      "false_negatives": 1647,
+      "contacts": 0,
+      "total_cost": 823500
+    }
+  ]
+}

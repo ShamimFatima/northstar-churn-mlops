@@ -1,0 +1,8 @@
+.venv
+data
+reports
+run
+src
+.git
+**/__pycache__
+*.pyc

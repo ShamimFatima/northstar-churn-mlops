@@ -1,0 +1,34 @@
+{
+  "model": "LogisticRegression",
+  "train_rows": 6400,
+  "test_rows": 1600,
+  "accuracy": 0.7706,
+  "precision": 0.5918,
+  "recall": 0.3519,
+  "f1": 0.4414,
+  "roc_auc": 0.7978,
+  "confusion_matrix": [
+    [
+      1088,
+      100
+    ],
+    [
+      267,
+      145
+    ]
+  ],
+  "numeric_features": [
+    "tenure_months",
+    "monthly_charges",
+    "total_charges",
+    "support_calls",
+    "senior_citizen",
+    "num_products",
+    "last_login_days"
+  ],
+  "categorical_features": [
+    "contract",
+    "internet_service",
+    "payment_method"
+  ]
+}
